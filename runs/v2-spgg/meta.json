@@ -1,0 +1,13 @@
+{
+  "arm": "spgg",
+  "tag": "v2",
+  "updates": 24,
+  "episodes_per_update": 32,
+  "eval_n": 60,
+  "eval_qids_sha": "1fb9e25376c8",
+  "eval_seed": 20261222,
+  "train_seed": 42,
+  "per_agent_policy": true,
+  "protocol": "PO",
+  "backbone": "vllm"
+}

@@ -1,0 +1,40 @@
+{
+  "run": "spgg_runs/v5bin-spgg",
+  "raw": "/workspace/spgg_runs/v5eval-spgg.json.raw.jsonl",
+  "source_meta": {
+    "arm": "spgg",
+    "tag": "v5bin",
+    "updates": 24,
+    "episodes_per_update": 32,
+    "eval_n": 40,
+    "eval_qids_sha": "a42f90c35ed8",
+    "eval_seed": 20261222,
+    "train_seed": 11,
+    "per_agent_policy": false,
+    "protocol": "PO",
+    "backbone": "vllm"
+  },
+  "eval_n": 200,
+  "eval_seed": 777,
+  "eval_qids_sha": "17e248b951eb",
+  "protocol": "PO",
+  "game": {
+    "B": 1.0,
+    "gamma": 1.5,
+    "rho": 1.8,
+    "P": 1.5,
+    "lam": 0.3
+  },
+  "metrics": {
+    "eval_success": 0.54,
+    "eval_mean_c": 0.5466666666666667,
+    "eval_c_agents": [
+      0.535,
+      0.565,
+      0.54
+    ],
+    "eval_accuracy": 0.5466666666666666,
+    "eval_tokens": 106.65333333333334,
+    "eval_max_tokens_param": 345.6616666666667
+  }
+}

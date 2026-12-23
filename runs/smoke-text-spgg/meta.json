@@ -1,0 +1,13 @@
+{
+  "arm": "spgg",
+  "tag": "smoke-text",
+  "updates": 1,
+  "episodes_per_update": 2,
+  "eval_n": 3,
+  "eval_qids_sha": "16935c38c853",
+  "eval_seed": 20261222,
+  "train_seed": 42,
+  "per_agent_policy": true,
+  "protocol": "PO",
+  "backbone": "synthetic"
+}

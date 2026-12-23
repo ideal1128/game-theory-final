@@ -1,0 +1,29 @@
+{
+  "arm": "spgg",
+  "tag": "v7",
+  "updates": 12,
+  "episodes_per_update": 32,
+  "eval_n": 200,
+  "eval_qids_sha": "c584394239b8",
+  "eval_seed": 20261223,
+  "train_seed": 42,
+  "per_agent_policy": true,
+  "protocol": "PO",
+  "backbone": "vllm",
+  "run_name": "spgg",
+  "game": {
+    "gamma": 1.5,
+    "B": 0.6,
+    "aggregate": "mean",
+    "lam": 0.3,
+    "kappa": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rho_n": 0.6,
+    "P": 1.5,
+    "n_agents": 3,
+    "samples_per_agent": 4
+  }
+}

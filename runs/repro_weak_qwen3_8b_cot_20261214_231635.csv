@@ -1,0 +1,61 @@
+qid,i,ok,pred,gold,tokens,text
+gsm8k-1309,1,0,2180,2280,224," Maryam = Sarah + $400 = $300 + $400 = $700    Now, we add up all the amounts:   Kim + Alexandra + Maryam + Sarah = $750 + $430 + $700 + $300 = $2180    答案：2180"
+gsm8k-228,1,1,1,1,194," place 4 + 2 = 6 pieces per minute.    To complete a 360-piece puzzle, it will take 360 ÷ 6 = 60 minutes.    Convert minutes to hours: 60 ÷ 60 = 1 hour.    答案：1"
+gsm8k-51,1,1,5,5,228,"then travels back at a speed of 6 miles per hour. The time to travel back is:  $$ \frac{30 \, \text{miles}}{6 \, \text{miles/hour}} = 5 \, \text{hours} $$  答案：5"
+gsm8k-563,1,1,12,12,179,"s needed: 12 + 8 = 20 candles.  Then, determine how many packs of candles are needed: 20 ÷ 5 = 4 packs.  Finally, calculate the total cost: 4 × $3 = $12.  答案：12"
+gsm8k-501,1,1,273,273,261,"ac{2}{4} = \frac{3}{4} $$  Each skein has 364 yards, so total yards used:   $$ \frac{3}{4} \times 364 = \frac{3 \times 364}{4} = \frac{1092}{4} = 273 $$  答案：273"
+gsm8k-457,1,1,45,45,232," east.   So, the total number of fairies becomes $ 50 + 25 = 75 $.   Then, 30 fairies flew away.   The remaining number of fairies is $ 75 - 30 = 45 $.    答案：45"
+gsm8k-285,1,1,21,21,132,"s 9 years old.   Her brother is twice her age, so he is $ 9 \times 2 = 18 $ years old now.   In 3 years, her brother will be $ 18 + 3 = 21 $ years old.    答案：21"
+gsm8k-209,1,1,145,145,318,"he total cost of half a dozen plates.    - So, $240x = 36,000 - 1200$.    - $240x = 34,800$.  4. **Solve for $x$:**    - $x = \frac{34,800}{240} = 145$.  答案：145"
+gsm8k-1116,1,1,60,60,163," This year, there was a 20% increase.   To find the increase:   20% of 50 = 0.20 × 50 = 10.    Add the increase to the original number:   50 + 10 = 60.    答案：60"
+gsm8k-178,1,1,122,122,192," has $ 40 - 4 = 36 $ crabs.   Rani has 10 more crabs than Monic, so Rani has $ 36 + 10 = 46 $ crabs.    Total number of crabs = $ 40 + 36 + 46 = 122 $    答案：122"
+gsm8k-1209,1,1,29,29,321,3 days on low: 3 × 1 = 3 liters. - 3 days on medium: 3 × 2 = 6 liters. - 5 days on high: 5 × 4 = 20 liters.  Total water removed: 3 + 6 + 20 = 29 liters.  答案：29
+gsm8k-864,1,1,80,80,199,os eaten by Mr. George = 20 burritos   Total number of burritos given out = 500 + 20 = 520 burritos   Total number of leftover burritos = 600 - 520 = 80   答案：80
+gsm8k-65,1,1,36,36,194," hours on TV and reading.   He does this 3 times a week, so he spends $3 \times 3 = 9$ hours per week.   In 4 weeks, he spends $9 \times 4 = 36$ hours.    答案：36"
+gsm8k-61,1,1,1430,1430,220, + $800 = $1300.    She then pays 10% of that amount for insurance:   10% of $1300 = 0.10 × $1300 = $130.    Total amount paid: $1300 + $130 = $1430.    答案：1430
+gsm8k-191,1,1,5,5,142,"or ten ducks per week:   10 ducks × 3.5 pounds = 35 pounds per week.  Next, divide by 7 to find the daily requirement:   35 pounds ÷ 7 = 5 pounds per day.  答案：5"
+gsm8k-447,1,1,5,5,199,"h 225 points and scores 10 points, so she now has:  $$ 225 + 10 = 235 $$  The difference between Joey's points and Marcy's points is:  $$ 240 - 235 = 5 $$  答案：5"
+gsm8k-476,1,1,5,5,193,"e an equal number of books to her 4 kids.   To find how many books each child got, divide the total number of books by the number of kids:   20 ÷ 4 = 5.    答案：5"
+gsm8k-1034,1,1,66,66,150,ed starts with $200.   He buys 3 books for $16 each:   3 × $16 = $48    He buys 3 pencils for $6 each:   3 × $6 = $18    Total spent:   $48 + $18 = $66    答案：66
+gsm8k-1232,1,1,15,15,181," the original amount.   So, she is left with:   $$ \frac{1}{4} \times 20 = 5 $$   Therefore, the number of pomelos she gave away is:   $$ 20 - 5 = 15 $$   答案：15"
+gsm8k-54,1,1,40,40,215,"er of adopted kittens, which is 3 × 7 = 21.   Trixie has had 12 kittens.    Total number of kittens = 7 (adopted) + 21 (Patchy's) + 12 (Trixie's) = 40.    答案：40"
+gsm8k-1149,1,1,93,93,151,"th of food per day.   So, the daily cost is:   3 fish × $1 = $3 per day.    May has 31 days.   So, the total cost for May is:   $3/day × 31 days = $93.    答案：93"
+gsm8k-407,1,1,2000,2000,264,"ow he has:  5,000 - 1,000 = 4,000 steps left.  After his jog, he had 2,000 steps left. That means he took:  4,000 - 2,000 = 2,000 steps during his jog.  答案：2000"
+gsm8k-859,1,1,1520,1520,208,"ceived 10% less than Rafaela, so she received 90% of $800, which is $800 × 0.9 = $720.   Altogether, Rafaela and Julieta received $800 + $720 = $1520.   答案：1520"
+gsm8k-451,1,1,11050,11050,205,"cost per balloon after the increase is:   $$ 45 + 20 = 65 $$  Now, calculate the cost for 170 balloons at the new price:   $$ 170 \times 65 = 11050 $$  答案：11050"
+gsm8k-919,1,1,90,90,296,"lipops.   - There are 30 students.   - Total lollipops sold = 30 × 10 = 300    Finally, calculate the total profit:   - Total profit = 300 × $0.3 = $90    答案：90"
+gsm8k-1206,1,1,40000,40000,243,".    He uses 60% of that to pay off his debts:   $100,000 × 0.60 = $60,000.    The amount left after paying debt is:   $100,000 - $60,000 = $40,000.    答案：40000"
+gsm8k-569,1,1,21,21,170,"itchell sold 21 lemonades at $4 each, so his total earnings are:   21 × 4 = 84    Liam made $63.    The difference in their earnings is:   84 − 63 = 21    答案：21"
+gsm8k-13,1,1,18,18,450,      $ x - \left( \frac{2x}{3} + 1 \right) = 5 $      $ x - \frac{2x}{3} - 1 = 5 $      $ \frac{x}{3} - 1 = 5 $      $ \frac{x}{3} = 6 $      $ x = 18 $  答案：18
+gsm8k-326,1,1,14,14,272, It is given that there were a total of 20 people heading to the third stop: $ x + 6 = 20 $.  Solving for $ x $: $$ x + 6 = 20 \\ x = 20 - 6 \\ x = 14 $$  答案：14
+gsm8k-865,1,1,23,23,193,- Red cars: 12   - Green cars: 12 - 2 = 10   - Blue cars: 10 × 3 = 30   - Total cars: 75    Yellow cars = 75 - (12 + 10 + 30) = 75 - 52 = 23    答案：23
+gsm8k-696,1,1,145,145,314,e than Tom: $ 3 \times 35 = 105 $ points.    Total points collected: $ 50 + 65 + 35 + 105 = 255 $.   Points missing to reach 400: $ 400 - 255 = 145 $.    答案：145
+gsm8k-318,1,1,123,123,203,0 × number of boys = 1/10 × 30 = 3  Total number of children = Number of boys + Number of girls + Number of nongendered children   = 30 + 90 + 3   = 123  答案：123
+gsm8k-440,1,1,98,98,296,   $$  3. **Calculate the perimeter**:      $$    \text{Perimeter} = 2 \times (\text{length} + \text{width}) = 2 \times (9 + 40) = 2 \times 49 = 98    $$  答案：98
+gsm8k-689,1,0,36,7,312,llipops: $ 10 \times 0.40 = 4.00 $ - Cost of 10 candies: $ 10 \times 3.20 = 32.00 $  Total cost for 10 lollipops and 10 candies: $ 4.00 + 32.00 = 36.00 $  答案：36
+gsm8k-189,1,1,34,34,251,"the costs: $20.25 (tickets) + $15.75 (food) + $66 (rides) = $102.  Finally, divide the total cost by 3 to find how much each friend paid: $102 ÷ 3 = $34.  答案：34"
+gsm8k-778,1,1,38,38,309," apricots**:      $ 6 \text{ pounds} \times \$3.00 \text{ per pound} = \$18.00 $  Now, add the costs together:   $ \$12.00 + \$8.00 + \$18.00 = \$38.00 $  答案：38"
+gsm8k-198,1,1,320,320,279,rom the first and second months:   $ 2 \times (60 + 40) = 2 \times 100 = 200 $ cards.  Total number of cards she has now:   $ 20 + 60 + 40 + 200 = 320 $  答案：320
+gsm8k-735,1,1,50,50,230,"20 + 10 = 30 $ votes.  The total votes for A and B is $ 20 + 30 = 50 $ votes.  Therefore, the remaining votes for candidate C is $ 100 - 50 = 50 $ votes.  答案：50"
+gsm8k-704,1,1,50,50,157,a divided $100 in the ratio 3:2.   Total parts = 3 + 2 = 5   Gerald's share = (3/5) × 100 = 60   Gerald spent $10 on a book.   Money left = 60 - 10 = 50   答案：50
+gsm8k-1236,1,1,84,84,227,"er used the remaining grapes to make 4 pies, with 12 grapes per pie:   $ 4 \times 12 = 48 $ grapes.    Total grapes at the beginning: $ 36 + 48 = 84 $.    答案：84"
+gsm8k-541,1,1,50,50,336,"45x = 1125 $$  Solving for $ x $: $$ x = \frac{1125}{45} = 25 $$  So, Elvis saves $25 per day in the first half, and $50 per day in the second half.  Answer: 50"
+gsm8k-88,1,1,8000,8000,199," sold is $ 10x $.  The total number of copies sold is given as 88,000:  $$ x + 10x = 88,000 $$  $$ 11x = 88,000 $$  $$ x = \frac{88,000}{11} = 8,000 $$  答案：8000"
+gsm8k-940,1,1,280,280,179,hen by the number of schools.  - Children per row = 8   - Rows per school = 7   - Schools = 5    $$ \text{Total children} = 8 \times 7 \times 5 = 280 $$  答案：280
+gsm8k-1098,1,1,30,30,158,"  Martha is 4 years younger than Mike, so Martha is $24 - 4 = 20$ years old.   Jeff is 10 years older than Martha, so Jeff is $20 + 10 = 30$ years old.    答案：30"
+gsm8k-255,1,0,176,192,226,"0 = 2$ cows per stall.  So, each stall now has:   $20 + 2 = 22$ cows.  Therefore, the total number of cows in 8 of the stalls is:   $8 \times 22 = 176$.  答案：176"
+gsm8k-775,1,1,276,276,223,orcycles:   228 wheels + 146 wheels = 374 wheels    Subtract the total wheels needed from the wheels available:   650 wheels - 374 wheels = 276 wheels    答案：276
+gsm8k-161,1,1,32,32,268,sea horses   - 2 more clownfish than Anakin = 3 + 2 = 5 clownfish    Total for Locsin = 5 + 3 + 5 = 13 fish    Total fish caught by both = 19 + 13 = 32    答案：32
+gsm8k-1130,1,1,25,25,311,"unces.    Total weight of crayons and boxes = 200 + 200 = 400 ounces.    There are 16 ounces to a pound, so total weight in pounds is:   400 ÷ 16 = 25.    答案：25"
+gsm8k-600,1,1,10,10,191,", so the new weight is:   $ 8 + (8 \times 0.5) = 8 + 4 = 12 $ pounds.    Then, he uses a weight two pounds lighter than that:   $ 12 - 2 = 10 $ pounds.    答案：10"
+gsm8k-1287,1,1,84,84,270,"ned with an age, we assume the other brother's age is not needed for the total.  - Therefore, the total age of all siblings is:     $ 48 + 12 + 24 = 84 $  答案：84"
+gsm8k-1266,1,1,147,147,204,"sumption: - Total daily consumption = 15 kg + 6 kg = 21 kg  Then, multiply by 7 to get the weekly consumption: - Weekly consumption = 21 kg × 7 = 147 kg  答案：147"
+gsm8k-740,1,1,25,25,226,es 5 = 10 $    Number of students who like to play video games = Total students - (bake + basketball + music)   = $ 50 - (10 + 5 + 10) = 50 - 25 = 25 $    答案：25
+gsm8k-1182,1,1,1800,1800,205,"imes 100 = 5400 \text{ books} $$  Now, divide the total number of books by the number of schools:  $$ \frac{5400}{3} = 1800 \text{ books per school} $$  答案：1800"
+gsm8k-393,1,1,20,20,203,c{90}{60} = 1.5 $ hours.    Total work time = $ 4 + 2 + 1.5 = 7.5 $ hours.    Percentage of time spent editing = $ \frac{1.5}{7.5} \times 100 = 20\% $.    答案：20
+gsm8k-142,1,1,140,140,196,"ime working instead, and he earns $10 per hour, then his earnings would be:  $$ 14 \text{ hours} \times 10 \text{ dollars/hour} = 140 \text{ dollars} $$  答案：140"
+gsm8k-93,1,1,36,36,312,"nds.  5. Gerald improved his speed by 10%, which means his new time is 90% of his original time:    $$    \text{New time} = 0.9 \times 40 = 36    $$  Answer: 36"
+gsm8k-466,1,0,100,1,272," discount, which is:   10% of 1000 = 100 cents   So she paid:   1000 - 100 = 900 cents    The difference in what they paid is:   900 - 800 = 100 cents    答案：100"
+gsm8k-592,1,1,1,1,256,$13      Shipping: Twice the Amazon shipping cost = 2 × $4 = $8      Total: $13 + $8 = $21  3. **Difference in cost**:      $21 (eBay) - $20 (Amazon) = $1  答案：1
+gsm8k-163,1,1,50,50,337,ction figures at $5 each:     $$   3 \times 5 = 15   $$ - 1 doll at $15:     $$   15   $$  ### Step 3: Add all the costs together $$ 20 + 15 + 15 = 50 $$  答案：50
+gsm8k-206,1,1,860,860,282,"ime he rode 60 kilometers, so total kilometers for this period:   $6 \times 60 = 360$ kilometers.    Total kilometers:   $500 + 360 = 860$ kilometers.    答案：860"

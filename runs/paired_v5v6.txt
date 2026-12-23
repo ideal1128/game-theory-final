@@ -1,0 +1,18 @@
+== per-condition success on the shared 200 held-out items ==
+untrained  50/200 = 0.250  Wilson95 [19.5,31.4] pp
+v5-spgg    108/200 = 0.540  Wilson95 [47.1,60.8] pp
+v5-plain   120/200 = 0.600  Wilson95 [53.1,66.5] pp
+v6-spgg    62/200 = 0.310  Wilson95 [25.0,37.7] pp
+v6-plain   71/200 = 0.355  Wilson95 [29.2,42.3] pp
+
+== paired comparisons (same qids; b01=only A right, b10=only B right) ==
+untrained -> v5-spgg: 13/71  diff=+29.0pp  McNemar p=0.000  paired bootstrap95 [+21.0,+37.0]pp
+untrained -> v5-plain: 8/78  diff=+35.0pp  McNemar p=0.000  paired bootstrap95 [+27.5,+42.5]pp
+untrained -> v6-spgg: 26/38  diff=+6.0pp  McNemar p=0.169  paired bootstrap95 [-2.0,+14.0]pp
+untrained -> v6-plain: 17/38  diff=+10.5pp  McNemar p=0.006  paired bootstrap95 [+3.5,+17.5]pp
+v5-spgg -> v5-plain: 18/30  diff=+6.0pp  McNemar p=0.111  paired bootstrap95 [-0.5,+12.5]pp
+v5-spgg -> v6-spgg: 57/11  diff=-23.0pp  McNemar p=0.000  paired bootstrap95 [-30.5,-15.5]pp
+v5-spgg -> v6-plain: 55/18  diff=-18.5pp  McNemar p=0.000  paired bootstrap95 [-26.5,-10.5]pp
+v5-plain -> v6-spgg: 65/7  diff=-29.0pp  McNemar p=0.000  paired bootstrap95 [-36.5,-22.0]pp
+v5-plain -> v6-plain: 63/14  diff=-24.5pp  McNemar p=0.000  paired bootstrap95 [-32.5,-16.5]pp
+v6-spgg -> v6-plain: 28/37  diff=+4.5pp  McNemar p=0.321  paired bootstrap95 [-3.0,+12.5]pp

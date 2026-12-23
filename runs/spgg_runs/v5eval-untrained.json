@@ -1,0 +1,31 @@
+{
+  "run": "spgg_runs/untrained",
+  "raw": "/workspace/spgg_runs/v5eval-untrained.json.raw.jsonl",
+  "source_meta": {
+    "arm": "spgg",
+    "tag": "untrained"
+  },
+  "eval_n": 200,
+  "eval_seed": 777,
+  "eval_qids_sha": "17e248b951eb",
+  "protocol": "PO",
+  "game": {
+    "B": 1.0,
+    "gamma": 1.5,
+    "rho": 1.8,
+    "P": 1.5,
+    "lam": 0.3
+  },
+  "metrics": {
+    "eval_success": 0.25,
+    "eval_mean_c": 0.2783333333333333,
+    "eval_c_agents": [
+      0.28,
+      0.305,
+      0.25
+    ],
+    "eval_accuracy": 0.2783333333333333,
+    "eval_tokens": 154.225,
+    "eval_max_tokens_param": 288.0
+  }
+}

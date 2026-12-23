@@ -1,0 +1,44 @@
+Heading 1 | 〇、先用一句话说清
+Heading 1 | 一、先补 5 个概念，后面全靠它们
+Heading 2 | 1. 搭便车（free-riding）
+Heading 2 | 2. 序贯 / 串行（sequential）
+Heading 2 | 3. 公共品（public good）
+Heading 2 | 4. 纳什均衡 / 子博弈完美均衡（SPNE）
+Heading 2 | 5. 机制设计（mechanism design）
+Heading 1 | 二、原文那篇论文在干什么
+Heading 2 | 2.1 设定
+Heading 2 | 2.2 奖金规则（这是全文的核心，务必看懂）
+Heading 2 | 2.3 原文怎么让模型真的照做
+Heading 1 | 三、我们做了什么：四件事
+Heading 2 | 第一件：把原文的证明重推一遍（理论审校）
+Heading 2 | 第二件：把发现的漏洞补上（修正 + 新结论）
+Heading 2 | 第三件：真的去跑实验（这是工作量最大的部分）
+Heading 2 | 第四件：把一切做成可交付、可复核的东西
+Heading 1 | 四、我们发现的三处理论问题（I1–I3）
+Heading 2 | I1：论文里其实有两套不同的奖励公式
+Heading 2 | I2：论文印出来的 γ 条件，比它自己证明需要的弱了一个 B 因子
+Heading 2 | I3：ρ 和 ρ_n 两个符号混用
+Heading 2 | 这三处的意义
+Heading 1 | 五、我们自己补的理论：三个结论
+Heading 2 | 结论 A：修正版定理（全局充分条件）
+Heading 2 | 结论 B：更精确的局部阈值 γ†（但只管局部）
+Heading 2 | 结论 C：罚金 P 到底还要不要
+Heading 2 | 一个必须说清的反例
+Heading 1 | 六、我们的实验：七组结果，一组一组说
+Heading 2 | 6.1 为什么要自己做"接力任务"（pilot）
+Heading 2 | 6.2 结果一：成败由"信息结构"决定，γ 几乎没用
+Heading 2 | 6.3 结果二：三个反直觉的细节
+Heading 2 | 6.4 结果三：GSM8K 标准题集上的复现（60 题）
+Heading 2 | 6.5 结果四：为了排除"天花板"，把模型压到 31.7%
+Heading 2 | 6.6 结果五：扩到 200 题，把误差缩小
+Heading 2 | 6.7 结果六：让模型直接报"贡献分"（连续质量分实验）
+Heading 2 | 6.8 结果七：换个"弱模型"试试（本地 Qwen3-8B）
+Heading 2 | 6.9 结果八：上云真跑"带训练"的版本（v5 / v6 / v7）
+Heading 2 | 6.10 用大白话解释"为什么机制没额外作用"
+Heading 1 | 七、所以最后结论是什么
+Heading 2 | 四条主要结论
+Heading 2 | 一句话总结
+Heading 1 | 八、这份项目里都有些什么文件
+Heading 1 | 九、如果被问到这些，怎么答
+Heading 1 | 十、一句话给完全不懂的人
+paras 223 tables 8

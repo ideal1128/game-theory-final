@@ -1,0 +1,402 @@
+% 编译方式（本机环境无 xelatex，使用项目内便携 tectonic）：
+% $env:TECTONIC_CACHE_DIR='E:\ds_workplace\projects\game-theory-final\tools\tectonic\cache'
+% .\tools\tectonic\tectonic.exe -X compile 03-theorems.tex
+% 课程报告第 3–5 章骨架：MAC-SPGG 的约化形式、唯一 SPNE 定理、占优阈值的紧性、
+% 与原文 Theorem 1 的逐条对照。标“本文”的结论均为本文件自行证明。
+% 版本 v3（2026-12-15）：将 \gt_i 命题收窄为 P=0、固定历史/续局的单智能体局部端点比较；
+% 含罚金 P>0 时端点差须保留 P·1(C(cmin)<B) 项（见 \ref{rem:penalty-gap} 反例）；
+% 不再由局部端点阈值推出全博弈唯一 SPNE 充要或 P>0 下的“罚金冗余”。
+% 数值校验见 experiments/check_thresholds.py 与 logs/check_thresholds.log。
+% v2（2026-12-14）：修正 v1 中“必要性”的错误刻画，改用凸函数端点比较。
+
+\documentclass[11pt]{article}
+\usepackage[UTF8]{ctex}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[margin=2.4cm]{geometry}
+
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{corollary}{推论}
+\theoremstyle{definition}
+\newtheorem{definition}{定义}
+\newtheorem{assumption}{假设}
+\theoremstyle{remark}
+\newtheorem{remark}{注}
+
+\newcommand{\cmin}{c_{\min}}
+\newcommand{\cmax}{c_{\max}}
+\newcommand{\Lbar}{\bar L}
+\newcommand{\1}{\mathbf{1}}
+\newcommand{\gt}{\gamma^{\dagger}}
+
+\title{多 LLM 协作的序贯公共品博弈：\\均衡唯一性与激励阈值的紧性}
+\author{（课程报告第 3--5 章草稿，v3）}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{与原文的对应关系（R0 核验，见 \texttt{06-paper-alignment.md}）}\label{sec:align}
+
+拿到 arXiv:2508.02076v1 全文后核对原文，有三点必须先讲清楚，否则后文的定理会和原文对不上号。
+
+\paragraph{(a) 原文定义 1 与附录 B 的证明不是同一个奖励函数。}
+定义 1 写的是 $R_i=-\ell_i(c_i)+\gamma\frac{c_i}{B}c_i+\frac{\rho}{n}C$，$C=c_n$；
+而附录 B 的证明通篇用
+$R_i=-\ell_i(c_i)+\gamma\frac{c_{i-1}}{B}c_i+\frac{\rho}{n}S_n-P\1(\cdot)$，$S_n=\sum_j c_j$。
+前者对 $c_i$ 是二次（凸），后者对 $c_i$ 是线性（凹）；前者非末位智能体的集体项边际为零，
+后者每人都有 $+\rho/n$。两套不能混写。
+
+\paragraph{(b) 本文采用哪一套。}
+第 \ref{sec:tight} 节起的定理采用\textbf{定义 1 的形式}（$c_i^2/B$，$C=c_n$），并把 $C$ 对 $c_i$
+的依赖以假设 \ref{as:mono} 的弹性 $g_i$ 显式化；$C=c_n$ 本身对应 $g_i=0$（$i<n$）的特例。
+这条一般化正是原文缺失的部分（其证明里 $g_i$ 干脆不出现）。
+
+\paragraph{(c) 原文框架内可以收紧的两处。}
+沿用原文附录 B 的奖励形式，历史给定、$\ell_i'$ 递增，记 $f(c)=-\ell_i(c)+\gamma\frac{c_{i-1}}{B}c+\frac{\rho}{n}c$，
+则 $f'(c)\ge-\ell_i'(\cmax)+\gamma\frac{\cmin}{B}+\frac{\rho}{n}$。令右端 $>0$，得证明\textbf{实际需要}的条件
+\begin{equation}\label{eq:gamma-need}
+\gamma>\frac{B}{\cmin}\Big(\max_i\ell_i'(\cmax)-\frac{\rho}{n}\Big).
+\end{equation}
+而原文印出的界是
+$\gamma>\max_{k}\frac{\ell_k'(\cmax)B-\rho/n}{\cmin/B}=\frac{B}{\cmin}\big(\ell'(\cmax)B-\frac{\rho}{n}\big)$，
+与 \eqref{eq:gamma-need} 相差一个 $B$ 因子：$B(q)<1$ 时原文的界\textbf{更弱}，不足以保证 $f$ 递增；
+$B(q)>1$ 时更保守。原文实验取 $B=0.85$，正落在"更弱"一侧——即 \texttt{06-paper-alignment.md} 的 I2。
+在 \eqref{eq:gamma-need} 成立的区间内，$f$ 在\textbf{整个} $[\cmin,\cmax]$ 上严格递增，
+而非只在原文划分的 $\mathcal A^+$ 上递增。
+
+\begin{theorem}[罚金冗余性，本文]\label{thm:penalty-red}
+在 \eqref{eq:gamma-need} 下，$f$ 全局严格递增，故低区 $\{c<B\}$ 已被严格支配，
+唯一 SPNE $(c_{\max},\dots,c_{\max})$ 与失败罚金 $P$ 无关；原文定理 1 给出的 $P$ 下界
+$(\Lbar+\gamma\frac{\cmax}{B}+\frac{\rho}{n})(\cmax-\cmin)$ 是多余的。
+\end{theorem}
+
+\begin{proof}
+$f$ 在 $[\cmin,\cmax]$ 上严格递增，故对任意 $c<B\le c'$ 有 $f(c)<f(c')\le f(\cmax)$，
+于是 $R_i^{-}(c)=f(c)-P<f(c)\le f(\cmax)=R_i^{+}(\cmax)$，对任意 $P\ge0$ 成立，
+故 $c_i=\cmax$ 在博弈树上严格占优，与 $P$ 无关。
+\end{proof}
+
+\begin{theorem}[充要罚金界，本文]\label{thm:penalty-tight}
+低区被支配的充要罚金界为
+\[
+\hat P=\max\Big\{0,\ \max_{c\in[\cmin,B)}f(c)-\max_{c\in[B,\cmax]}f(c)\Big\},
+\]
+$f$ 全局递增时 $\hat P=0$；只有 $\gamma$ 落在“局部递增、全局非递增”的区间，$\hat P>0$ 才起作用。
+\end{theorem}
+
+\begin{remark}
+定理 \ref{thm:penalty-red}、\ref{thm:penalty-tight} 的 $f$ 是原文附录 B 的\textbf{线性}形式
+（对 $c_i$ 线性、分红按 $S_n$）；本文定义 1 的\textbf{二次}形式（$c_i^2/B$、$C=c_n$，见第 \ref{sec:reduce} 节）
+下对应的充要罚金界是第 \ref{sec:penalty} 节定理 \ref{thm:penalty}，两者不是同一个量，报告里分开引用。
+\end{remark}
+
+\paragraph{(d) 与后文阈值的关系。}
+原文在定义 1 形式下没有给出紧阈值。第 \ref{sec:tight} 节的
+$\gt_i=\frac{B(\kappa_i-\frac{\rho}{n}g_i)}{\cmin+\cmax}$
+只是\textbf{$P=0$、固定历史与其他参与者行动、线性成本、端点转移 $\Delta C=g_i\Delta$} 下
+单智能体端点比较的充要阈值；它是局部条件，不是含罚金全博弈唯一 SPNE 的充要刻画。
+含 $P>0$ 时端点差还多出 $+P\mathbf 1(C(\cmin)<B)$（注 \ref{rem:penalty-gap}），旧式漏项，不能再称全模型充要。
+全博弈唯一 SPNE 的充分条件见定理 \ref{thm:sufficient}（或修正版 Theorem 1）。这个阈值与原文（线性化后）的
+$\gamma_{\rm need}=\frac{B}{\cmin}(\max_i\ell_i'(\cmax)-\frac{\rho}{n})$ 也不是同一个量：前者用 $(\cmin+\cmax)$ 作分母、
+把 $g_i$ 显式放进分子；后者在 $g_i\to0$ 时趋于一个由 $\cmin$ 控制的有限值。
+而 Thm 1 印出的界再多乘一个 $B$（见 \eqref{eq:gamma-need} 下的讨论），$B=0.85$ 时比证明所需更弱。
+报告里三个阈值（原文印出、证明所需、本文局部端点阈值）必须分别标注适用范围，不能互相引用。
+
+\subsection{原文 Theorem~1 的修正版（附录 B 形式，可直接引用）}\label{sec:fix1}
+
+把附录 B 实际用到的模型写成自洽的一套：$n$ 个智能体按 $1,\dots,n$ 串行行动，行动空间
+$[\cmin,\cmax]$，$0<\cmin\le\cmax$ 且 $\cmax\ge B:=B(q)$；$\ell_i$ 在 $[\cmin,\cmax]$ 上
+二阶连续可导、严格凸、$\ell_i'>0$（原文假设 1--2）；成功当且仅当末位成绩 $c_n\ge B$。收益函数统一为
+\begin{equation}\label{eq:appB}
+R_i=-\ell_i(c_i)+\gamma\frac{c_{i-1}}{B}\,c_i+\frac{\rho}{n}\,S_n-P\,\1(c_n<B),\qquad
+S_n=\sum_{j=1}^n c_j,
+\end{equation}
+其中 $i=1$ 时不含 $\frac{c_{i-1}}{B}c_i$ 项；记 $\rho_n:=\rho/n$（附录 B 在 $\rho$ 与 $\rho_n$ 之间混用，
+这里固定为 $\rho_n$，与原文定义 1 的 $\frac{\rho}{n}C$ 一致）。
+
+\begin{theorem}[修正版 Theorem 1]\label{thm:fix1}
+设
+\begin{equation}\label{eq:C1}
+\rho_n>\max_i\ell_i'(\cmax)\qquad(\text{即 }\rho>n\max_i\ell_i'(\cmax)),
+\end{equation}
+\begin{equation}\label{eq:C2}
+\gamma>\gamma_{\rm need}:=\max\Big\{0,\ \frac{B}{\cmin}\big(\max_k\ell_k'(\cmax)-\rho_n\big)\Big\}.
+\end{equation}
+则对任意 $P\ge0$，博弈有唯一 SPNE，且 $\mathbf c^*=(\cmax,\dots,\cmax)$。
+\end{theorem}
+
+\begin{proof}
+对 $i=n,n-1,\dots,1$ 做逆向归纳。先固定任意历史 $h_{i-1}$。
+
+\emph{第 $n$ 位。}记 $f(c)=-\ell_n(c)+\gamma\frac{c_{n-1}}{B}c+\rho_n(S_{n-1}+c)$，
+则 $R_n(c)=f(c)-P\1(c<B)$，且
+\[
+f'(c)=-\ell_n'(c)+\gamma\frac{c_{n-1}}{B}+\rho_n
+\ge-\ell_n'(\cmax)+\gamma\frac{\cmin}{B}+\rho_n>0:
+\]
+若 $\rho_n\ge\max_i\ell_i'(\cmax)$，由 \eqref{eq:C1} 右端 $\ge\gamma\frac{\cmin}{B}>0$；
+否则由 \eqref{eq:C2} 有 $\gamma\frac{\cmin}{B}>\max_k\ell_k'(\cmax)-\rho_n\ge\ell_n'(\cmax)-\rho_n$。
+故 $f$ 在 $[\cmin,\cmax]$ 上严格递增。对任意 $c<B\le c'$，
+$R_n(c)=f(c)-P<f(c)\le f(\cmax)=R_n(\cmax)$（用到 $\cmax\ge B$，且 $P\ge0$ 使右端更大），
+故 $c_n=\cmax$ 是严格最优反应，也是唯一的最优反应。
+
+\emph{第 $i<n$ 位。}归纳假设 $i+1,\dots,n$ 在任意历史下取 $\cmax$。于是
+$S_n=S_{i-1}+c_i+(n-i)\cmax\ge\cmax\ge B$，罚金指示为 0，且
+\[
+R_i(c)=-\ell_i(c)+\gamma\frac{c_{i-1}}{B}c+\rho_n\big(S_{i-1}+c+(n-i)\cmax\big),
+\]
+$R_i'(c)\ge-\ell_i'(\cmax)+\gamma\frac{\cmin}{B}+\rho_n>0$（$i=1$ 时去掉 $\gamma$ 项，仅靠 \eqref{eq:C1} 即 $>0$）。
+故严格最优反应 $c_i=\cmax$。由逆向归纳，$\mathbf c^*=(\cmax,\dots,\cmax)$ 是唯一 SPNE。
+\end{proof}
+
+\begin{remark}[与原文 Theorem~1 的三处差异]
+\begin{enumerate}
+\item \textbf{罚金条件取消。}证明中只用到 $P\ge0$，原文的
+$P>(\max_i\ell_i'+\gamma\frac{\cmax}{B}+\rho_n)(\cmax-\cmin)$ 不是必需的。
+\item \textbf{$\gamma$ 条件改为 \eqref{eq:C2}。}原文主文印出的
+$\gamma>\max_k\frac{\ell_k'(\cmax)B-\rho_n}{\cmin/B}$ 与附录的
+$\gamma>\frac{\ell_k'(\cmax)-\rho_n}{\cmin/B}$ 在 $B<1$ 时都弱于 $\gamma_{\rm need}$（分别差 $B$ 因子与 $\rho/\rho_n$ 写法），
+不足以单独推出严格递增；数值反例见 \texttt{06-paper-alignment.md} 的 I2。
+\item \textbf{不需要 $t_k$ 划分。}附录 B 第 2 步把 $k<n$ 的“高区”阈值改写成未定义的 $t_k$；
+在上面的归纳里，末位最优反应与历史无关恒为 $\cmax$，前面每位面对的都是常数续局，$t_k$ 构造可以省掉。
+\end{enumerate}
+\end{remark}
+
+\section{从文本动作到质量分动作}
+主线论文把智能体 $i$ 的动作写成 $\tau_i=T_i(h_i,q)$，再由评估器给出质量分
+$c_i=\mathcal{E}(\tau_i,q)$。做博弈论分析必须把“文本动作”归约为“数值动作”，原文仅以
+Assumption~1 一笔带过。本文显式补上：
+
+\begin{assumption}[动作归约]\label{as:reduce}
+对每个 $i$ 与任务 $q$，存在映射 $\phi_i$ 使 $c_i=\phi_i(\tau_i)$，且对任意
+$c\in[\cmin,\cmax]$ 存在 $\tau_i$ 使 $\phi_i(\tau_i)=c$。故可把 $c_i$ 直接视为行动。
+\end{assumption}
+
+\begin{remark}
+若 LLM 只能产出有限个离散质量档位，把 $[\cmin,\cmax]$ 换成有限集 $D$，下文所有“严格递增”
+改为“在 $D$ 上单调”，定理结论不变，但连续性论证需改写。这一点写进“局限”。
+\end{remark}
+
+\section{MAC-SPGG 的约化形式}\label{sec:reduce}
+
+\begin{definition}[序贯公共品博弈]\label{def:game}
+参与者 $N=\{1,\dots,n\}$ 按序行动，行动空间 $A_i=[\cmin,\cmax]$，$0<\cmin\le\cmax<\infty$。
+信息结构：部分观察（PO）$h_i=\{\tau_{i-1}\}$；完全观察（FO）$h_i=\{\tau_1,\dots,\tau_{i-1}\}$。
+末位成绩 $C(\vec c,q)=c_n$，阈值 $B(q)>0$，成功指示 $\1(C\ge B)$。
+\end{definition}
+
+\begin{definition}[协同对齐奖励，原文 Definition~1]\label{def:reward}
+\[
+R_i = -\ell_i(c_i) + \gamma\,\frac{c_i}{B}\,c_i + \frac{\rho}{n}\,C(\vec c,q)
+- P\cdot\1\big(C(\vec c,q)<B(q)\big).
+\]
+$\gamma>0$ 协同系数，$\rho>0$ 集体分红系数，$P>0$ 失败罚金，$\ell_i$ 个体成本。
+\end{definition}
+
+\begin{assumption}[有界与凸性，原文 Assumption~1--2]\label{as:cost}
+$0<\cmin$，$c_i\in[\cmin,\cmax]$；$\ell_i\in C^2$，$\ell_i'>0$，$\ell_i''>0$，$\ell_i'$ 连续。
+记 $\Lbar=\max_{i}\ell_i'(\cmax)$。
+\end{assumption}
+
+\begin{assumption}[转移单调性]\label{as:mono}
+固定其余参与者行动，$C$ 关于 $c_i$ 单调不减；记局部弹性 $g_i=\partial C/\partial c_i\in[0,1]$，
+并在端点比较中作线性化 $\Delta C=g_i\,\Delta c_i$。
+\end{assumption}
+
+\begin{remark}
+假设 \ref{as:mono} 是原文\textbf{未显式声明}、但证明不可缺少的结构性条件。在 PO 模式下 $C$ 对早期
+$c_i$ 的依赖要经过 $i\to i+1\to\cdots\to n$ 的逐级压缩，$g_i$ 可能极小；这直接决定了第
+\ref{sec:tight} 节阈值的取值范围。
+\end{remark}
+
+\begin{assumption}[成功需要全员满贡献]\label{as:success}
+$C(\cmax,\dots,\cmax)\ge B>\max\{C(\vec c):\exists i,\ c_i=\cmin\}$。
+\end{assumption}
+
+\section{充分条件：严格递增 $\Rightarrow$ 唯一 SPNE}
+
+\begin{lemma}[边际形式]\label{lem:marginal}
+在假设 \ref{as:reduce}--\ref{as:mono} 下
+\[
+\frac{\partial R_i}{\partial c_i} = -\ell_i'(c_i) + \frac{2\gamma c_i}{B} + \frac{\rho}{n}g_i .
+\]
+若 $\dfrac{2\gamma\cmin}{B}>\Lbar$，则每个 $R_i$ 关于 $c_i$ 在 $[\cmin,\cmax]$ 上严格递增。
+\end{lemma}
+
+\begin{theorem}[唯一 SPNE，充分条件]\label{thm:sufficient}
+在假设 \ref{as:reduce}--\ref{as:success} 与
+\begin{equation}\label{eq:mono}
+\frac{2\gamma\cmin}{B}>\Lbar
+\end{equation}
+下，对任意固定历史与其他参与者行动，$R_i(c_i)$ 关于 $c_i$ 在 $[\cmin,\cmax]$ 上严格递增。
+因此 $c_i=\cmax$ 是严格占优策略，且 $(\cmax,\dots,\cmax)$ 是唯一 SPNE
+（有限序贯博弈中，严格占优策略剖面唯一 SPNE；证明逐节点给出最优反应）。
+\end{theorem}
+
+\begin{proof}
+取 $\cmin\le c<c'\le\cmax$。由凸性 $\ell_i(c')-\ell_i(c)\le\Lbar(c'-c)$；由 $c+c'\ge2\cmin$，
+$\gamma(c'^2-c^2)/B\ge 2\gamma\cmin(c'-c)/B$；由假设 \ref{as:mono}，$\frac{\rho}{n}[C(c')-C(c)]\ge0$。
+三式相加得
+$R_i(c')-R_i(c)\ge\big(2\gamma\cmin/B-\Lbar\big)(c'-c)>0$。若 $c'$ 使 $C\ge B$ 而 $c$ 使 $C<B$，
+则 $R_i(c)=D_i(c)-P<D_i(c)<D_i(c')=R_i(c')$，结论不变。该比较对任意固定历史与其他参与者行动成立，
+故 $c_i=\cmax$ 在每一信息节点都是严格最优反应；有限序贯博弈逆向归纳给出唯一 SPNE
+$(\cmax,\dots,\cmax)$。
+\end{proof}
+
+\begin{corollary}[搭便车消失]\label{cor:nofree}
+均衡路径上 $C=\cmax\ge B$，任务成功；总协同奖励 $n\gamma\cmax^2/B$，达社会最优。
+\end{corollary}
+
+\section{单智能体端点阈值：$P=0$、固定历史下的局部刻画}\label{sec:tight}
+
+\eqref{eq:mono} 只是充分条件；它要求 $R_i$ 在整个区间上严格递增。真正紧的刻画来自
+“凸函数在闭区间上的最大值必在端点取得”，但必须先把适用范围和罚金跳跃讲清楚。
+本节只讨论\textbf{$P=0$、固定历史 $h_{i-1}$ 与其他参与者行动}下的单智能体端点比较；
+此时 $R_i$ 关于 $c_i$ 是严格凸二次函数。
+含 $P>0$ 的完整博弈不能把本节的 $\gt_i$ 当作充要条件（见注 \ref{rem:penalty-gap}）；
+全博弈唯一 SPNE 另由定理 \ref{thm:sufficient}（充分条件）或逐节点逆向归纳处理。
+
+\begin{theorem}[$P=0$、固定历史下的单智能体端点阈值]\label{thm:tight}
+设 $\ell_i(c)=\kappa_i c$（$\kappa_i>0$）、$P=0$；固定历史 $h_{i-1}$ 与其他参与者行动，
+把 $C$ 视为 $c_i$ 的函数，记端点差 $\Delta:=\cmax-\cmin>0$、
+$g_i:=[C(\cmax,\cdot)-C(\cmin,\cdot)]/\Delta\in[0,1]$。
+则在该次单智能体端点比较中，$c_i=\cmax$ 是严格最优反应当且仅当
+\begin{equation}\label{eq:tight}
+\gamma \;>\; \gt_i \;:=\; \frac{B\,\big(\kappa_i-\frac{\rho}{n}g_i\big)}{\cmin+\cmax}.
+\end{equation}
+若等号成立，两端收益相等（$\cmax$ 与 $\cmin$ 同为最优反应）；若小于，则 $\cmin$ 严格优于 $\cmax$。
+\end{theorem}
+
+\begin{proof}
+此时 $R_i(c)=-\kappa_i c+\gamma c^2/B+\rho_n C(c)$。因 $\gamma>0$，$R_i$ 是 $c$ 的严格凸函数，
+$[\cmin,\cmax]$ 上的最大点必在端点取得，且严格性排除内部最大值。比较两端：
+\[
+R_i(\cmax)-R_i(\cmin)=\Delta\Big[-\kappa_i+\frac{\gamma(\cmin+\cmax)}{B}+\frac{\rho}{n}g_i\Big],
+\quad \Delta=\cmax-\cmin>0,
+\]
+其中用到 $\cmax^2-\cmin^2=(\cmin+\cmax)\Delta$ 与端点差定义
+$\rho_n[C(\cmax)-C(\cmin)]=\Delta\,\rho_n g_i$。令方括号为正即得 \eqref{eq:tight}。
+\end{proof}
+
+\begin{remark}[含罚金时的漏项与数值反例]\label{rem:penalty-gap}
+若 $P>0$ 且端点上有 $C(\cmin)<B\le C(\cmax)$（假设 \ref{as:success} 允许这种情形），则
+$R_i(\cmin)=D_i(\cmin)-P$、$R_i(\cmax)=D_i(\cmax)$（$D_i$ 为不含罚金的收益），准确的两端差为
+\[
+R_i(\cmax)-R_i(\cmin)=\Delta\Big[-\kappa_i+\frac{\gamma(\cmin+\cmax)}{B}+\frac{\rho}{n}g_i\Big]
++P\,\mathbf 1\!\big(C(\cmin)<B\big).
+\]
+旧证明只写第一项，漏掉 $+P\mathbf 1(C(\cmin)<B)$。数值反例：
+$B=0.85$、$\cmin=0.1$、$\cmax=1$、$\kappa_i=0.1$、$\rho g_i=0$、$P=3$、$C(\cmin)<B\le C(\cmax)$。
+旧阈值 $\gt_i=0.85\times0.1/1.1\approx0.07727$。
+\begin{itemize}
+\item 取 $\gamma=0.5$：不含罚金的旧端点差为
+$\Delta[-0.1+0.5\times1.1/0.85]=0.4924$，实际
+$R_i(1)-R_i(0.1)=0.4882-(-3.0041)=3.4924$，正好多出 $P=3$。
+\item 取 $\gamma=0.05<0.07727$：旧“充要”判据说“不严格偏好满贡献”，但实际
+$R_i(1)=-0.0412>R_i(0.1)=-3.0094$，仍然严格偏好满贡献——旧 iff 在含罚金时失败。
+\end{itemize}
+修正后的端点严格偏好条件为
+\[
+\gamma>\frac{B\big(\kappa_i-\rho_n g_i\big)-B\,P\,\mathbf 1(C(\cmin)<B)/\Delta}{\cmin+\cmax}
+\]
+（仅当 $C(\cmin)<B\le C(\cmax)$ 时出现罚金项；若两端同处成功或失败区，指示项抵消）。
+这只是固定历史下的单智能体端点比较，不涉及全博弈唯一 SPNE。
+\end{remark}
+
+\begin{remark}[充分阈值与局部端点阈值的关系]\label{rem:not-tight}
+在定理 \ref{thm:tight} 的 $P=0$、$g_i=0$ 特例下，比较本文单调性充分阈值
+$\gamma^*=B\Lbar/(2\cmin)$ 与局部端点阈值 $\gt_i=B\kappa_i/(\cmin+\cmax)$：
+\[
+\frac{\gamma^*}{\gt_i}=\frac{\cmin+\cmax}{2\cmin}\cdot\frac{\Lbar}{\kappa_i}.
+\]
+当 $\kappa_i=\Lbar$ 时即为 $(\cmin+\cmax)/(2\cmin)\ge1$。数值例：
+$\cmin=0.1,\ \cmax=1,\ \kappa=1.4,\ g=0,\ B=1$ 时 $\gamma^*=7.0$、$\gt=1.2727$，相差 5.5 倍。
+这是上述特例的数值与比值，不是任意 $g_i$、任意 $P$ 下的普遍结论。
+数值校验见 \texttt{logs/check\_\allowbreak thresholds.log}。
+\end{remark}
+
+\begin{corollary}[局部比较静态]\label{cor:transparency}
+在定理 \ref{thm:tight} 的局部端点比较范围内，只要 $\kappa_i>\rho_n g_i$，$\gt_i$ 关于 $g_i$ 严格递减：
+给定其他条件，转移斜率 $g_i$ 越大，端点条件越容易满足。PO/FO 只表示历史可见性；
+某个具体 $C$ 下 $g_i$ 的数值及其在 PO/FO 间的排序需要由转移函数或实验确定，
+不能仅从 PO/FO 标签自动推出。另 FO 的观察成本（token 与信息过载，体现为 $\ell_i$ 上升）更高。
+因此这是局部比较静态，不是全博弈均衡比较静态。
+\end{corollary}
+
+\begin{remark}
+推论 \ref{cor:transparency} 说明：在局部阈值范围内，透明度的作用不是“提高理性”，
+而是改变激励阈值的可达性；但阈值本身与历史可见性、转移函数和成本结构一起决定，
+不能把 PO/FO 的标签直接等同于 $g_i$ 的大小。
+\end{remark}
+
+\section{罚金的作用}\label{sec:penalty}
+
+\begin{theorem}[罚金的充要下界]\label{thm:penalty}
+在假设 \ref{as:success} 下，“成功并满贡献”严格优于“不贡献并失败”当且仅当
+\begin{equation}\label{eq:P}
+P \;>\; \hat P := \Big[\ell_i(\cmax)-\ell_i(\cmin)\Big]
+-\frac{\gamma(\cmax^2-\cmin^2)}{B}-\frac{\rho}{n}\big[C_{\text{成}}-C_{\text{败}}\big]
+\end{equation}
+对一切 $i$ 成立。其仅依赖于成本的充分上界为 $P>\Lbar(\cmax-\cmin)$，且当 $\gamma,\rho\to0$、
+$\ell$ 线性时两者重合（故该界在极限意义下不可改进）。
+\end{theorem}
+
+\begin{proof}
+直接相减：$R_i(\text{成功})-R_i(\text{失败})=\big[\cdots\big]+P$，令其 $>0$ 即 \eqref{eq:P}。
+凸性给出 $\ell_i(\cmax)-\ell_i(\cmin)\le\Lbar(\cmax-\cmin)$，另两项非负，故 $\Lbar(\cmax-\cmin)$ 是
+$\hat P$ 的上界。
+\end{proof}
+
+\begin{remark}[局部阈值与罚金的关系：不能互相推出]\label{rem:penalty-local}
+定理 \ref{thm:penalty} 是在假设 \ref{as:success} 下，单独比较“成功并满贡献”与“失败不贡献”
+两个端点的罚金下界；它不依赖定理 \ref{thm:tight}。
+定理 \ref{thm:tight} 的 $\gt_i$ 只在 $P=0$、固定历史 $h_{i-1}$ 与其他参与者行动、固定续局的
+单智能体端点比较中有定义；不能把它代入或反推出含 $P>0$ 的罚金下界 $\hat P$，
+也不能由它得到一般 $P>0$ 下的“罚金冗余”或全博弈唯一 SPNE。
+含罚金的全博弈结论只能回到定理 \ref{thm:penalty-red} 的全局递增充分条件，
+或在每一历史节点做逆向归纳（如定理 \ref{thm:sufficient} 的充分条件）。
+\end{remark}
+
+\section{与原文 Theorem~1 的逐条对照}\label{sec:compare}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lll}
+\toprule
+量 & 原文（AAMAS 2026, Thm.~1） & 本文 \\
+\midrule
+$\rho$ & $\rho>n\max_i\ell_i'(\cmax)$ & 对唯一性非必需；作用是集体对齐 \\
+$\gamma$ & $\gamma>\max_k\dfrac{\ell_k'(\cmax)B-\rho/n}{\cmin/B}$ & $\gt=\dfrac{B\max_i(\kappa_i-\frac{\rho}{n}g_i)}{\cmin+\cmax}$（仅 $P=0$、固定历史局部端点比较） \\
+$P$ & 含 $\gamma,\rho$ 的保守式 & $\hat P$ 端点比较式（与局部阈值 $\gt$ 分别适用，不能互推） \\
+隐含假设 & 未声明转移单调性 & 假设 \ref{as:mono}（$g_i\in[0,1]$） \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+三点差异写进“讨论”：
+
+\begin{enumerate}
+\item \textbf{$\gamma$ 的分母。}原文分母是 $\cmin/B$，本文由端点比较得到 $\cmin+\cmax$；两者数量级不同，
+不可能同时为紧。需要核对附录 B 的推导链（见 \texttt{04-reading-notes.md} 核对清单第 1 条）。
+\item \textbf{$P$ 的冗余。}原文把 $\gamma,\rho$ 也算进罚金下界；本文证明 $\gamma$ 够大时罚金非必需。
+\item \textbf{$\rho$ 的真实角色。}$\rho$ 通过 $g_i$ 进入阈值：只在转移效应能传递到末位成绩时才起作用；
+在 PO 模式下 $\rho$ 的激励作用被稀释——原文的消融实验测了 $\rho$，但定理没有把这个机制讲清楚。
+\end{enumerate}
+
+\section{可直接写进报告的结论清单}
+\begin{enumerate}
+\item 充分条件下存在唯一 SPNE，且为全员满贡献、任务成功（定理 \ref{thm:sufficient}）。
+\item 在线性成本、$P=0$、固定历史与其他参与者行动、端点转移 $\Delta C=g_i\Delta$ 的局部比较中，
+$c_i=\cmax$ 严格最优的\textbf{充要}阈值为
+$\gt_i=B(\kappa_i-\frac{\rho}{n}g_i)/(\cmin+\cmax)$（定理 \ref{thm:tight}）。
+这不是含罚金全博弈唯一 SPNE 的充要条件；含 $P>0$ 时端点差须加 $P\mathbf 1(C(\cmin)<B)$（注 \ref{rem:penalty-gap}）。
+\item 在 $P=0$、$g_i=0$ 特例下，本文单调性充分阈值比局部端点阈值保守
+$(\cmin+\cmax)/(2\cmin)$ 倍（当 $\kappa_i=\Lbar$）；5.5 倍只是 $\cmin=0.1,\cmax=1,\kappa=1.4,g=0$ 的数值例（注 \ref{rem:not-tight}）。
+\item 罚金的充要下界 $\hat P$ 是“成功满贡献 vs 失败不贡献”端点比较的独立结论；
+局部的 $\gamma>\gt_i$ 只在 $P=0$、固定历史的单智能体端点比较中有定义，不能推出 $\hat P$ 或一般 $P>0$ 的罚金冗余（注 \ref{rem:penalty-local}）。
+\item 局部阈值对 $g_i$ 的依赖给出局部比较静态；PO/FO 标签不能自动确定 $g_i$ 的大小，也不能自动推出全博弈比较静态（推论 \ref{cor:transparency}）。
+\end{enumerate}
+
+\end{document}

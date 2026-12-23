@@ -1,0 +1,20 @@
+[spgg] upd 01 succ=0.312 c=0.248 R=-0.706 max_tok=286 pi=-0.012 v=1.261 37.79s
+[spgg] upd 02 succ=0.250 c=0.276 R=-0.479 max_tok=279 pi=0.042 v=1.153 51.46s
+[spgg] upd 03 succ=0.312 c=0.309 R=-0.035 max_tok=292 pi=-0.022 v=1.655 66.22s
+[spgg] eval@3: succ=0.250 c=0.291 per_agent=[0.453, 0.106, 0.314] tok=149
+[spgg] upd 04 succ=0.312 c=0.304 R=-0.529 max_tok=291 pi=-0.043 v=0.857 106.49s
+[spgg] upd 05 succ=0.188 c=0.324 R=0.001 max_tok=304 pi=0.000 v=1.634 121.99s
+[spgg] upd 06 succ=0.188 c=0.301 R=-0.368 max_tok=300 pi=0.002 v=1.130 136.99s
+[spgg] eval@6: succ=0.267 c=0.316 per_agent=[0.439, 0.175, 0.333] tok=162
+[spgg] upd 07 succ=0.219 c=0.303 R=-0.287 max_tok=300 pi=-0.035 v=1.526 178.57s
+[spgg] upd 08 succ=0.344 c=0.284 R=-0.324 max_tok=305 pi=0.016 v=1.200 192.98s
+[spgg] upd 09 succ=0.125 c=0.407 R=0.465 max_tok=330 pi=-0.068 v=2.766 213.06s
+[spgg] eval@9: succ=0.083 c=0.388 per_agent=[0.473, 0.226, 0.464] tok=199
+[spgg] upd 10 succ=0.125 c=0.351 R=0.142 max_tok=329 pi=0.010 v=1.752 263.66s
+[spgg] upd 11 succ=0.031 c=0.423 R=0.648 max_tok=334 pi=0.021 v=1.964 284.85s
+[spgg] upd 12 succ=0.156 c=0.344 R=0.095 max_tok=342 pi=-0.097 v=1.822 301.76s
+[spgg] eval@12: succ=0.033 c=0.486 per_agent=[0.52, 0.432, 0.505] tok=249
+[spgg] upd 13 succ=0.062 c=0.354 R=-0.095 max_tok=368 pi=-0.054 v=1.918 360.78s
+[spgg] upd 14 succ=0.094 c=0.440 R=0.572 max_tok=387 pi=-0.039 v=2.423 382.22s
+[spgg] upd 15 succ=0.031 c=0.477 R=0.784 max_tok=384 pi=-0.011 v=2.313 405.05s
+[spgg] eval@15: succ=0.000 c=0.542 per_agent=[0.533, 0.518, 0.576] tok=278

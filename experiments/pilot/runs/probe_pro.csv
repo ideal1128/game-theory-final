@@ -1,0 +1,4 @@
+mode,task_id,agent,c_i,C,success,reward
+po,d1,1,1.0,1.0,1,3.4
+po,d1,2,1.0,1.0,1,3.0
+po,d1,3,1.0,1.0,1,2.6

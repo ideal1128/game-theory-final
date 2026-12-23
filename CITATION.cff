@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "如果这份材料对你有帮助，请引用本仓库；代码与文档许可见 LICENSE。"
+title: "MAC-SPGG 的审校、推理期实现与复现：序贯公共品博弈在多 LLM 协作中的应用"
+abstract: >
+  课程研究项目。对 MAC-SPGG（Liang 等, AAMAS 2026, arXiv:2508.02076v1）的收益机制做了三处理论审校
+  （I2 的 B 因子、缺失的 g_i、罚金跳变项），给出修正版充分条件、局部精确阈值与罚金下界；
+  在真实 API / 本地模型 / 云端 vLLM 三条路线复现，报告“条件性有效、本配置测不到额外效应”的负结果。
+authors:
+  - alias: ideal1128
+    name: "ideal1128"
+date-released: "2026-12-23"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/ideal1128/game-theory-final"
+keywords:
+  - public goods game
+  - sequential game
+  - multi-agent LLM
+  - mechanism design
+  - reproduction study

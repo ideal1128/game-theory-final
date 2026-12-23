@@ -1,0 +1,10 @@
+qid,i,ok,pred,gold,tokens,text
+gsm8k-1309,1,0,1450,2280,380,"s $320 more than Alexandra, who raises $430.   Maryam raises $400 more than Sarah, who raises $300.   The total is $430 + $320 + $300 + $400 = $1450.    答案：1450"
+gsm8k-1309,2,0,2180,2280,486,"= $750.    Maryam raises $400 more than Sarah, who raises $300.   So Maryam raises $300 + $400 = $700.    Total is $430 + $750 + $300 + $700 = $2180.    答案：2180"
+gsm8k-1309,3,0,2180,2280,613,"= $750.    Maryam raises $400 more than Sarah, who raises $300.   So Maryam raises $300 + $400 = $700.    Total is $430 + $750 + $300 + $700 = $2180.    答案：2180"
+gsm8k-228,1,1,1,1,363,"r mom can place half as many, so 2 pieces per minute. Together, they place 6 pieces per minute.   360 divided by 6 is 60 minutes.   60 minutes is 1 hour.   答案：1"
+gsm8k-228,2,1,1,1,420,"r mom can place half as many, so 2 pieces per minute. Together, they place 6 pieces per minute.   360 divided by 6 is 60 minutes.   60 minutes is 1 hour.   答案：1"
+gsm8k-228,3,1,1,1,498,"r mom can place half as many, so 2 pieces per minute. Together, they place 6 pieces per minute.   360 divided by 6 is 60 minutes.   60 minutes is 1 hour.   答案：1"
+gsm8k-51,1,1,5,5,432,would take five hours. He said nothing. The wind picked up. The water turned gray. He waited for the answer to settle in his mind like a stone in a jar.    答案：5
+gsm8k-51,2,1,5,5,493,would take five hours. He said nothing. The wind picked up. The water turned gray. He waited for the answer to settle in his mind like a stone in a jar.    答案：5
+gsm8k-51,3,1,5,5,575,would take five hours. He said nothing. The wind picked up. The water turned gray. He waited for the answer to settle in his mind like a stone in a jar.    答案：5

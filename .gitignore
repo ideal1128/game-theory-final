@@ -1,0 +1,38 @@
+# 大体积、可重建、或版权不宜再分发的文件（仓库只放可复算的最小集合）
+
+# 项目内 LaTeX 引擎（约 117 MB，可用 tectonic 官方安装替代）
+tools/tectonic/
+
+# 结果打包副本（与 runs/ 内容重复，15 MB）
+runs/results-final.tar.gz
+
+# 与 runs/ 顶层同名目录逐字节相同的重复副本（已核验哈希一致）
+runs/spgg_runs/smoke1-plain/
+runs/spgg_runs/smoke1-spgg/
+runs/spgg_runs/v1-plain/
+runs/spgg_runs/v1-spgg/
+runs/spgg_runs/v2-plain/
+runs/spgg_runs/v2-spgg/
+runs/spgg_runs/v2probe-plain/
+runs/spgg_runs/v2probe-spgg/
+runs/spgg_runs/v2probe2-plain/
+runs/spgg_runs/v2probe2-spgg/
+
+# 原论文全文（版权归原作者；仓库只放链接与引用说明，见 refs/README.md）
+refs/paper.html
+refs/paper.txt
+
+# Python / 系统 / 编辑器临时文件
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地机密（任何情况下都不得入库）
+.env
+*.env
+secrets/
+*_api_key.txt

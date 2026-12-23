@@ -1,0 +1,5 @@
+DOCX parts=1 chars=18972 paragraphs=428 tables=10
+PPTX parts=25 chars=5771 slides=13 notes=12
+docx_parts=['word/document.xml']
+pptx_first3=['ppt/notesSlides/notesSlide1.xml', 'ppt/notesSlides/notesSlide10.xml', 'ppt/notesSlides/notesSlide11.xml'] last3=['ppt/slides/slide7.xml', 'ppt/slides/slide8.xml', 'ppt/slides/slide9.xml'] total=25
+EXIT=0

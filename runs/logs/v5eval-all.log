@@ -1,0 +1,16 @@
+=== spgg_runs/untrained
+reuse fixed eval set: /workspace/spgg_runs/eval_qids-v5eval.json (200 items)
+{"eval_success": 0.25, "eval_mean_c": 0.2783333333333333, "eval_c_agents": [0.28, 0.305, 0.25], "eval_accuracy": 0.2783333333333333, "eval_tokens": 154.225, "eval_max_tokens_param": 288.0}
+=== spgg_runs/v5bin-spgg
+reuse fixed eval set: /workspace/spgg_runs/eval_qids-v5eval.json (200 items)
+{"eval_success": 0.54, "eval_mean_c": 0.5466666666666667, "eval_c_agents": [0.535, 0.565, 0.54], "eval_accuracy": 0.5466666666666666, "eval_tokens": 106.65333333333334, "eval_max_tokens_param": 345.6616666666667}
+=== spgg_runs/v5bin-plain
+reuse fixed eval set: /workspace/spgg_runs/eval_qids-v5eval.json (200 items)
+{"eval_success": 0.6, "eval_mean_c": 0.6033333333333334, "eval_c_agents": [0.59, 0.62, 0.6], "eval_accuracy": 0.6033333333333334, "eval_tokens": 100.66666666666667, "eval_max_tokens_param": 271.69}
+=== spgg_runs/v6pa-spgg
+reuse fixed eval set: /workspace/spgg_runs/eval_qids-v5eval.json (200 items)
+{"eval_success": 0.31, "eval_mean_c": 0.3466666666666667, "eval_c_agents": [0.345, 0.385, 0.31], "eval_accuracy": 0.3466666666666667, "eval_tokens": 141.525, "eval_max_tokens_param": 291.0883333333333}
+=== spgg_runs/v6pa-plain
+reuse fixed eval set: /workspace/spgg_runs/eval_qids-v5eval.json (200 items)
+{"eval_success": 0.355, "eval_mean_c": 0.3466666666666667, "eval_c_agents": [0.31, 0.375, 0.355], "eval_accuracy": 0.3466666666666667, "eval_tokens": 141.44, "eval_max_tokens_param": 283.77166666666665}
+=== all done

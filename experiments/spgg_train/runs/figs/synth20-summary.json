@@ -1,0 +1,18 @@
+{
+  "spgg": {
+    "first_eval": 0.7125,
+    "last_eval": 0.8625,
+    "first_c": 0.7374999999999999,
+    "last_c": 0.8791666666666668,
+    "first_max_tokens": 312.92083333333335,
+    "last_max_tokens": 397.8
+  },
+  "plain": {
+    "first_eval": 0.7375,
+    "last_eval": 0.7875,
+    "first_c": 0.6875,
+    "last_c": 0.6291666666666667,
+    "first_max_tokens": 247.3,
+    "last_max_tokens": 180.62083333333334
+  }
+}

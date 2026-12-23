@@ -1,0 +1,13 @@
+{
+  "arm": "spgg",
+  "tag": "synth24pa",
+  "updates": 24,
+  "episodes_per_update": 64,
+  "eval_n": 100,
+  "eval_qids_sha": "0f2e0ad1c811",
+  "eval_seed": 20261222,
+  "train_seed": 42,
+  "per_agent_policy": true,
+  "protocol": "PO",
+  "backbone": "synthetic"
+}

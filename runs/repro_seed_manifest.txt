@@ -1,0 +1,23 @@
+# GSM8K 复现种子清单（自动核对）
+
+数据: E:\ds_workplace\data\gsm8k\test.jsonl (1319 lines)
+实测：全部 10 个 CSV（首轮 5 条件 + budget80 5 条件）的题目集合与 seed=42 采样 **60/60 完全重合**；
+seed=20241214 采样仅重合 3/60。脚本 `experiments/gsm8k_repro.py` 默认 `--seed 42`（第 114 行）。
+
+## seed=42 采样的 60 个 qid（按采样顺序）
+
+gsm8k-1309, gsm8k-228, gsm8k-51, gsm8k-563, gsm8k-501, gsm8k-457, gsm8k-285, gsm8k-209, gsm8k-1116, gsm8k-178
+...(共 60 个)...
+
+## 核对明细
+
+- repro_budget80_cot_20261214_214939.csv : 60/60
+- repro_budget80_nospg-fo_20261214_214939.csv : 60/60
+- repro_budget80_nospg-po_20261214_214939.csv : 60/60
+- repro_budget80_spgg-fo_20261214_214939.csv : 60/60
+- repro_budget80_spgg-po_20261214_214939.csv : 60/60
+- repro_cot_20261214_181010.csv : 60/60
+- repro_nospg-fo_20261214_181010.csv : 60/60
+- repro_nospg-po_20261214_181010.csv : 60/60
+- repro_spgg-fo_20261214_181010.csv : 60/60
+- repro_spgg-po_20261214_181010.csv : 60/60

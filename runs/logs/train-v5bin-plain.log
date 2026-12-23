@@ -1,0 +1,35 @@
+reuse fixed eval set: /workspace/spgg_runs/eval_qids-v5bin.json (40 items)
+[plain] upd 01 succ=0.344 c=0.417 R=0.168 max_tok=286 pi=-0.020 v=0.092 32.18s
+[plain] upd 02 succ=0.188 c=0.240 R=0.071 max_tok=277 pi=-0.005 v=0.070 46.68s
+[plain] upd 03 succ=0.188 c=0.219 R=0.070 max_tok=287 pi=-0.042 v=0.065 61.57s
+[plain] eval@3: succ=0.300 c=0.333 per_agent=[0.3, 0.4, 0.3] tok=161
+[plain] upd 04 succ=0.281 c=0.260 R=0.129 max_tok=282 pi=-0.035 v=0.086 93.48s
+[plain] upd 05 succ=0.188 c=0.260 R=0.073 max_tok=290 pi=-0.022 v=0.068 108.17s
+[plain] upd 06 succ=0.250 c=0.302 R=0.122 max_tok=282 pi=0.002 v=0.067 120.49s
+[plain] eval@6: succ=0.275 c=0.325 per_agent=[0.325, 0.375, 0.275] tok=140
+[plain] upd 07 succ=0.312 c=0.292 R=0.149 max_tok=275 pi=-0.007 v=0.082 150.9s
+[plain] upd 08 succ=0.438 c=0.385 R=0.226 max_tok=268 pi=0.015 v=0.104 164.58s
+[plain] upd 09 succ=0.375 c=0.385 R=0.191 max_tok=275 pi=0.030 v=0.094 177.64s
+[plain] eval@9: succ=0.425 c=0.425 per_agent=[0.375, 0.475, 0.425] tok=130
+[plain] upd 10 succ=0.281 c=0.281 R=0.138 max_tok=268 pi=0.005 v=0.075 204.48s
+[plain] upd 11 succ=0.281 c=0.323 R=0.138 max_tok=255 pi=0.002 v=0.073 216.78s
+[plain] upd 12 succ=0.344 c=0.365 R=0.184 max_tok=245 pi=-0.034 v=0.087 227.59s
+[plain] eval@12: succ=0.525 c=0.542 per_agent=[0.5, 0.6, 0.525] tok=120
+[plain] upd 13 succ=0.406 c=0.406 R=0.221 max_tok=257 pi=-0.078 v=0.088 252.12s
+[plain] upd 14 succ=0.406 c=0.458 R=0.216 max_tok=272 pi=0.025 v=0.092 263.88s
+[plain] upd 15 succ=0.500 c=0.521 R=0.277 max_tok=266 pi=0.009 v=0.094 274.82s
+[plain] eval@15: succ=0.550 c=0.583 per_agent=[0.575, 0.625, 0.55] tok=122
+[plain] upd 16 succ=0.469 c=0.500 R=0.256 max_tok=297 pi=0.005 v=0.095 300.58s
+[plain] upd 17 succ=0.375 c=0.396 R=0.201 max_tok=266 pi=-0.015 v=0.091 312.2s
+[plain] upd 18 succ=0.500 c=0.500 R=0.280 max_tok=255 pi=-0.047 v=0.095 322.28s
+[plain] eval@18: succ=0.500 c=0.467 per_agent=[0.4, 0.5, 0.5] tok=116
+[plain] upd 19 succ=0.625 c=0.542 R=0.355 max_tok=277 pi=0.033 v=0.091 345.87s
+[plain] upd 20 succ=0.469 c=0.469 R=0.263 max_tok=252 pi=-0.021 v=0.098 355.71s
+[plain] upd 21 succ=0.344 c=0.375 R=0.180 max_tok=272 pi=-0.018 v=0.086 367.9s
+[plain] eval@21: succ=0.525 c=0.500 per_agent=[0.45, 0.525, 0.525] tok=110
+[plain] upd 22 succ=0.531 c=0.448 R=0.297 max_tok=262 pi=0.001 v=0.097 391.43s
+[plain] upd 23 succ=0.688 c=0.635 R=0.393 max_tok=279 pi=-0.011 v=0.084 401.54s
+[plain] upd 24 succ=0.750 c=0.688 R=0.432 max_tok=266 pi=0.025 v=0.072 411.44s
+[plain] eval@24: succ=0.650 c=0.567 per_agent=[0.475, 0.575, 0.65] tok=114
+[plain] FINAL OOS succ=0.675 c=0.625
+done -> /workspace/spgg_runs/v5bin-plain

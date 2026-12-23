@@ -1,0 +1,15 @@
+﻿cot        final= 31.7%  any= 31.7%  tokens/task=   159  -> repro_budget80_cot_20261214_214939.csv
+nospg-po   final= 55.0%  any= 55.0%  tokens/task=   820  -> repro_budget80_nospg-po_20261214_214939.csv
+nospg-fo   final= 51.7%  any= 58.3%  tokens/task=   813  -> repro_budget80_nospg-fo_20261214_214939.csv
+spgg-po    final= 50.0%  any= 53.3%  tokens/task=   813  -> repro_budget80_spgg-po_20261214_214939.csv
+spgg-fo    final= 53.3%  any= 55.0%  tokens/task=   819  -> repro_budget80_spgg-fo_20261214_214939.csv
+
+| 条件 | 最终准确率 | 任一智能体正确 | token/题 |
+|---|---|---|---|
+| cot | 31.7% | 31.7% | 159 |
+| nospg-po | 55.0% | 55.0% | 820 |
+| nospg-fo | 51.7% | 58.3% | 813 |
+| spgg-po | 50.0% | 53.3% | 813 |
+| spgg-fo | 53.3% | 55.0% | 819 |
+
+calls=780 model=deepseek-v4-1-flash-economy-261017

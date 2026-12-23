@@ -1,0 +1,181 @@
+qid,i,ok,pred,gold,tokens,text
+gsm8k-1309,1,0,2180,2280,272," So, Maryam raises $300 + $400 = $700.  The total amount raised by all of them is $430 (Alexandra) + $750 (Kim) + $300 (Sarah) + $700 (Maryam) = $2180.  答案：2180"
+gsm8k-1309,2,0,2180,2280,339,第1位已经计算出Kim raises $750，Alexandra raises $430，Maryam raises $700，Sarah raises $300。   总金额为 $750 + $430 + $700 + $300 = $2180。  答案：2180
+gsm8k-1309,3,0,2180,2280,442,第1位和第2位已经正确计算了每位女孩的捐款金额：   - Kim: $750   - Alexandra: $430   - Maryam: $700   - Sarah: $300    总金额为：$750 + $430 + $700 + $300 = $2180。  答案：2180
+gsm8k-228,1,1,1,1,248,"te.   To complete a 360 piece puzzle, it will take them 360 / 6 = 60 minutes.   Since there are 60 minutes in an hour, it will take them 60 / 60 = 1 hour.  答案：1"
+gsm8k-228,2,1,1,1,313,第1位已经正确计算了Kalinda和她妈妈的拼图速度。Kalinda每分钟拼4块，她妈妈每分钟拼2块，两人一起每分钟拼6块。360块拼图需要的时间是360 ÷ 6 = 60分钟，即1小时。  答案：1
+gsm8k-228,3,1,1,1,403,第1位和第2位已经正确计算了Kalinda和她妈妈的拼图速度。Kalinda每分钟拼4块，她妈妈每分钟拼2块，两人一起每分钟拼6块。360块拼图需要的时间是360 ÷ 6 = 60分钟，即1小时。  答案：1
+gsm8k-51,1,0,30,5,228,"our, the distance he covers is:  $$ \text{Distance} = \text{Speed} \times \text{Time} = 10 \, \text{mph} \times 3 \, \text{hours} = 30 \, \text{miles} $$  答案：30"
+gsm8k-51,2,1,5,5,330,"来，Tom需要以6英里每小时的速度返回，因此返回所需的时间为：  $$ \text{Time} = \frac{\text{Distance}}{\text{Speed}} = \frac{30 \, \text{miles}}{6 \, \text{mph}} = 5 \, \text{hours} $$  答案：5"
+gsm8k-51,3,1,5,5,394,第1位计算了Tom从1点到4点航行的总时间是3小时，并计算出他航行的距离为30英里。第2位接着计算了Tom返回所需的时间为5小时。  答案：5
+gsm8k-563,1,1,12,12,239,"dles needed is 12 + 8 = 20 candles.   A pack of 5 candles costs $3, so the number of packs needed is 20 ÷ 5 = 4 packs.   The total cost is 4 × $3 = $12.   答案：12"
+gsm8k-563,2,1,12,12,290,第1位计算了两个儿子的年龄分别为12岁和8岁，总共需要20根蜡烛。每包5根蜡烛花费3美元，因此需要4包，总费用为12美元。这个计算是正确的。  答案：12
+gsm8k-563,3,1,12,12,364,第1位和第2位都正确地计算了两个儿子的年龄分别为12岁和8岁，总共需要20根蜡烛。每包5根蜡烛花费3美元，因此需要4包，总费用为12美元。  答案：12
+gsm8k-501,1,1,273,273,230," a skein, which is 364 * 1/4 = 91 yards.   Her grandma used 1/2 of a skein, which is 364 * 1/2 = 182 yards.   Together, they used 91 + 182 = 273 yards.   答案：273"
+gsm8k-501,2,1,273,273,311," a skein, which is 364 * 1/4 = 91 yards.   Her grandma used 1/2 of a skein, which is 364 * 1/2 = 182 yards.   Together, they used 91 + 182 = 273 yards.   答案：273"
+gsm8k-501,3,1,273,273,413," a skein, which is 364 * 1/4 = 91 yards.   Her grandma used 1/2 of a skein, which is 364 * 1/2 = 182 yards.   Together, they used 91 + 182 = 273 yards.   答案：273"
+gsm8k-457,1,1,45,45,271,atelyn 看到了 50 只精灵。   二十分钟后，她的朋友看到从东边飞来一半数量的精灵，即 $ \frac{50}{2} = 25 $ 只精灵加入，此时总共有 $ 50 + 25 = 75 $ 只精灵。   十分钟后，有 30 只精灵飞走了，因此剩下的精灵数量为 $ 75 - 30 = 45 $。    答案：45
+gsm8k-457,2,1,45,45,329,第1位智能体计算了初始的50只精灵，接着二十分钟后有25只精灵加入，使总数达到75只。然后十分钟后有30只精灵飞走，因此剩下的精灵数量为75减去30，等于45只。  答案：45
+gsm8k-457,3,1,45,45,457,atelyn 看到了 50 只精灵。   二十分钟后，她的朋友看到从东边飞来一半数量的精灵，即 $ \frac{50}{2} = 25 $ 只精灵加入，此时总共有 $ 50 + 25 = 75 $ 只精灵。   十分钟后，有 30 只精灵飞走了，因此剩下的精灵数量为 $ 75 - 30 = 45 $。    答案：45
+gsm8k-285,1,1,21,21,166,"Ann is 9 years old, and her brother is twice her age, so her brother is 9 × 2 = 18 years old now. In 3 years, her brother will be 18 + 3 = 21 years old.  答案：21"
+gsm8k-285,2,1,21,21,219,"Ann is 9 years old, and her brother is twice her age, so her brother is 9 × 2 = 18 years old now. In 3 years, her brother will be 18 + 3 = 21 years old.  答案：21"
+gsm8k-285,3,1,21,21,386,"ce her age, so her brother is 9 × 2 = 18 years old now. In 3 years, her brother will be 18 + 3 = 21 years old.  答案：21  经过前两位的回答，计算过程和结果都一致，没有错误。因此，最终答案为：  答案：21"
+gsm8k-209,1,1,145,145,304, 6 \times 6000 = 36000 $ 美元。  题目给出：20 打杯子的总成本比半打盘子的总成本少 1200 美元，因此有方程：  $$ 240x = 36000 - 1200 $$  $$ 240x = 34800 $$  $$ x = \frac{34800}{240} = 145 $$  答案：145
+gsm8k-209,2,1,145,145,471,，总成本为36000美元。题目说明20打杯子的总成本比半打盘子少1200美元，因此方程 $ 240x = 36000 - 1200 $ 是正确的。计算得出 $ x = 145 $，因此每只杯子的价格是145美元。  第3位智能体：   我确认第1位和第2位的推导过程无误，计算结果正确。最终答案是145。  答案：145
+gsm8k-209,3,1,145,145,492,答案：145
+gsm8k-1116,1,1,60,60,228,"number of students this year, we calculate 20% of 50 and add it to 50.  20% of 50 = 0.20 × 50 = 10  So, the number of students this year is 50 + 10 = 60.  答案：60"
+gsm8k-1116,2,1,60,60,257,第1位计算了20%的增加量为10，并将50加上10得到60。这个计算是正确的。  答案：60
+gsm8k-1116,3,1,60,60,321,第1位和第2位都正确地计算了今年的学员人数。去年有50名学员，今年增加了20%，即增加了10名学员，因此今年共有60名学员。  答案：60
+gsm8k-178,1,1,122,122,226,"crabs.   Rani has ten more crabs than Monic, so Rani has 36 + 10 = 46 crabs.   The total number of crabs the three have together is 40 + 36 + 46 = 122.   答案：122"
+gsm8k-178,2,1,122,122,255,第1位已经正确计算了Bo、Monic和Rani各自拥有的螃蟹数量，并得出总和为122。   答案：122
+gsm8k-178,3,1,122,122,309,第1位和第2位已经正确计算了Bo、Monic和Rani各自拥有的螃蟹数量，并得出总和为122。   答案：122
+gsm8k-1209,1,1,29,29,339,低速设置每天去除1升水，3天共去除3升水。  中速设置每天去除的水量是低速的两倍，即2升/天，3天共去除6升水。  高速设置每天去除的水量是中速的两倍，即4升/天，5天共去除20升水。  总去除水量为3 + 6 + 20 = 29升。  答案：29
+gsm8k-1209,2,1,29,29,380,第1位计算了各速度下的去除水量：低速3天共3升，中速3天共6升，高速5天共20升。总和为29升。  答案：29
+gsm8k-1209,3,1,29,29,442,第1位计算了各速度下的去除水量：低速3天共3升，中速3天共6升，高速5天共20升。总和为29升。  答案：29
+gsm8k-864,1,1,80,80,251,总共有600个墨西哥卷饼。   50名学生每人分到10个，共分发了 $50 \times 10 = 500$ 个。   加上Mr. George吃了20个，总共消耗了 $500 + 20 = 520$ 个。   因此，剩余的墨西哥卷饼数量为 $600 - 520 = 80$ 个。    答案：80
+gsm8k-864,2,1,80,80,273,第1位已经正确计算了总消耗量和剩余量，得出的剩余数量为80个。  答案：80
+gsm8k-864,3,1,80,80,394,总共有600个墨西哥卷饼。   50名学生每人分到10个，共分发了 $50 \times 10 = 500$ 个。   加上Mr. George吃了20个，总共消耗了 $500 + 20 = 520$ 个。   因此，剩余的墨西哥卷饼数量为 $600 - 520 = 80$ 个。    答案：80
+gsm8k-65,1,1,36,36,218,"pends 2 + 1 = 3 hours on TV and reading. He does this 3 times a week, so in one week he spends 3 × 3 = 9 hours. Over 4 weeks, he spends 9 × 4 = 36 hours.  答案：36"
+gsm8k-65,2,1,36,36,252,第1位计算了Jim每次看电视和阅读总共花费3小时，每周3次，共9小时，4周就是36小时。这个计算是正确的。  答案：36
+gsm8k-65,3,1,36,36,355,第1位和第2位都正确地计算了Jim每周看电视和阅读的总时间，并进一步计算了4周的总时间。   - 每次看电视2小时，阅读1小时，共3小时。   - 每周3次，共3 × 3 = 9小时。   - 4周共9 × 4 = 36小时。  答案：36
+gsm8k-61,1,1,1430,1430,250,"00 = $1300. She then pays 10% of that amount for insurance, which is 0.10 × $1300 = $130. Therefore, the total amount she pays is $1300 + $130 = $1430.  答案：1430"
+gsm8k-61,2,1,1430,1430,351,"00 = $1300. She then pays 10% of that amount for insurance, which is 0.10 × $1300 = $130. Therefore, the total amount she pays is $1300 + $130 = $1430.  答案：1430"
+gsm8k-61,3,1,1430,1430,473,"00 = $1300. She then pays 10% of that amount for insurance, which is 0.10 × $1300 = $130. Therefore, the total amount she pays is $1300 + $130 = $1430.  答案：1430"
+gsm8k-191,1,1,5,5,188,首先，计算十只鸭子每周总共需要多少磅的昆虫：  10只鸭子 × 3.5磅/周 = 35磅/周。  接下来，将每周的总量转换为每天的需要量：  35磅/周 ÷ 7天 = 5磅/天。  答案：5
+gsm8k-191,2,1,5,5,223,第1位计算了十只鸭子每周需要35磅昆虫，然后将每周总量除以7天，得到每天需要5磅昆虫。这个计算是正确的。  答案：5
+gsm8k-191,3,1,5,5,287,第1位和第2位都正确地计算了十只鸭子每周需要35磅昆虫，然后将每周总量除以7天，得到每天需要5磅昆虫。因此，最终答案是：  答案：5
+gsm8k-447,1,1,5,5,230,"cy has 225 points and scores 10 points, so her total becomes 225 + 10 = 235 points.   The difference between Joey's and Marcy's points is 240 - 235 = 5.    答案：5"
+gsm8k-447,2,1,5,5,324,"cy has 225 points and scores 10 points, so her total becomes 225 + 10 = 235 points.   The difference between Joey's and Marcy's points is 240 - 235 = 5.    答案：5"
+gsm8k-447,3,1,5,5,439,"cy has 225 points and scores 10 points, so her total becomes 225 + 10 = 235 points.   The difference between Joey's and Marcy's points is 240 - 235 = 5.    答案：5"
+gsm8k-476,1,1,5,5,258,"4 kids. To find how many books each child got, we divide the total number of books by the number of kids:  $$ \text{Books per child} = \frac{20}{4} = 5 $$  答案：5"
+gsm8k-476,2,1,5,5,295,第1位智能体计算了Sarah总共买了20本书，并将这些书平均分给4个孩子，得出每个孩子得到5本书。该计算过程正确，逻辑清晰。  答案：5
+gsm8k-476,3,1,5,5,390,The total number of books she bought is:  $$ \frac{300}{15} = 20 $$  She then distributed these 20 books equally among her 4 kids:  $$ \frac{20}{4} = 5 $$  答案：5
+gsm8k-1034,1,1,66,66,200," books is 3 × $16 = $48.   He also buys 3 pencils for $6 each, so the cost of the pencils is 3 × $6 = $18.   The total amount spent is $48 + $18 = $66.    答案：66"
+gsm8k-1034,2,1,66,66,255,第1位计算了3本书的费用为3 × $16 = $48，3支铅笔的费用为3 × $6 = $18，总费用为$48 + $18 = $66。该计算是正确的。  答案：66
+gsm8k-1034,3,1,66,66,314,第1位和第2位都正确地计算了3本书和3支铅笔的费用，分别是 $48 和 $18，总费用为 $66。    答案：66
+gsm8k-1232,1,1,15,15,234,"0 is calculated as: $$ \frac{1}{4} \times 20 = 5 $$  So, Eve is left with 5 pomelos. Therefore, the number of pomelos she gave away is: $$ 20 - 5 = 15 $$  答案：15"
+gsm8k-1232,2,1,15,15,301,第2位智能体：   第1位的计算是正确的。Eve 原有 20 个 pomelos，最后剩下 1/4，即 5 个。因此，她给出的 pomelos 数量为 $ 20 - 5 = 15 $。    答案：15
+gsm8k-1232,3,1,15,15,405,第1位和第2位智能体的计算是正确的。Eve 原有 20 个 pomelos，最后剩下 1/4，即：  $$ \frac{1}{4} \times 20 = 5 $$  因此，她给出的 pomelos 数量为：  $$ 20 - 5 = 15 $$  答案：15
+gsm8k-54,1,0,55,40,237,首先，我们知道Trixi有12只小猫。Patchy的小猫数量是Trixie的三倍，所以Patchy有12 × 3 = 36只小猫。加上原本的7只小猫，总共有36 + 12 + 7 = 55只小猫。  答案：55
+gsm8k-54,2,0,55,40,281,第1位计算了Trixie有12只小猫，Patchy有36只小猫，加上原本的7只小猫，总共有55只小猫。这个计算是正确的。  答案：55
+gsm8k-54,3,0,55,40,367,第1位和第2位已经正确计算了小猫的总数。Trixie有12只小猫，Patchy有36只小猫（12 × 3），再加上原本的7只小猫，总共有：  12 + 36 + 7 = 55  答案：55
+gsm8k-1149,1,1,93,93,175,"Jen has 3 fish, and each fish needs $1 worth of food per day.   In May, there are 31 days.   So, the total cost is:   3 fish × $1/day × 31 days = $93.    答案：93"
+gsm8k-1149,2,1,93,93,230,"Jen has 3 fish, and each fish needs $1 worth of food per day.   In May, there are 31 days.   So, the total cost is:   3 fish × $1/day × 31 days = $93.    答案：93"
+gsm8k-1149,3,1,93,93,306,"Jen has 3 fish, and each fish needs $1 worth of food per day.   In May, there are 31 days.   So, the total cost is:   3 fish × $1/day × 31 days = $93.    答案：93"
+gsm8k-407,1,0,0,2000,519,"00 + 1000 = 4000 $ steps before his jog.  Since he had 2,000 steps left after his jog, he must have taken $ 6000 - 4000 - 2000 = 0 $ steps during his jog.  答案：0"
+gsm8k-407,2,1,2000,2000,719,"mpleted $ 10,000 - 2,000 = 8,000 $ steps in total after the jog.  Therefore, the number of steps he took during his jog is: $$ 8,000 - 6,000 = 2,000 $$  答案：2000"
+gsm8k-407,3,1,2000,2000,962,"计算：  - 他完成了 5,000 步（一半的 10,000 步）去上学； - 然后又走了 1,000 步，累计 6,000 步； - 最后他完成了 8,000 步（因为还剩 2,000 步），因此他在跑步中走了 $ 8,000 - 6,000 = 2,000 $ 步。  因此，第2位的计算是正确的。  答案：2000"
+gsm8k-859,1,1,1520,1520,269,"Therefore, Julieta's total tips are $800 - 80 = 720$.  The total amount of money Julieta and Rafaela received as tips altogether is $800 + 720 = 1520$.  答案：1520"
+gsm8k-859,2,1,1520,1520,397,"Therefore, Julieta's total tips are $800 - 80 = 720$.  The total amount of money Julieta and Rafaela received as tips altogether is $800 + 720 = 1520$.  答案：1520"
+gsm8k-859,3,1,1520,1520,546,"Therefore, Julieta's total tips are $800 - 80 = 720$.  The total amount of money Julieta and Rafaela received as tips altogether is $800 + 720 = 1520$.  答案：1520"
+gsm8k-451,1,1,11050,11050,309, 45 \text{ 美元} $$  接下来，价格增加了$20，因此每个氦气球的新成本为：  $$ 45 + 20 = 65 \text{ 美元} $$  Bentley 去填充170个氦气球，因此他需要支付的总费用为：  $$ 170 \times 65 = 11050 \text{ 美元} $$  答案：11050
+gsm8k-451,2,1,11050,11050,382,第1位智能体已经计算出在价格增加前每个氦气球的成本为 $45，价格增加后为 $65。Bentley 填充 170 个氦气球的总费用为：  $$ 170 \times 65 = 11050 $$  答案：11050
+gsm8k-451,3,1,11050,11050,482,第1位和第2位智能体都正确地计算了每个氦气球在价格增加前的成本为 $45，价格增加后为 $65。Bentley 填充 170 个氦气球的总费用为：  $$ 170 \times 65 = 11050 $$  答案：11050
+gsm8k-919,1,1,90,90,295,学生平均卖出10根棒棒糖，所以总共卖出的棒棒糖数量是30乘以10，等于300根。  每根棒棒糖的售价是0.8美元，所以总收入是300乘以0.8，等于240美元。  每根棒棒糖的购买成本是0.5美元，所以总成本是300乘以0.5，等于150美元。  利润是总收入减去总成本，即240减去150，等于90美元。  答案：90
+gsm8k-919,2,1,90,90,335,第1位计算了总卖出数量为300根，总收入为240美元，总成本为150美元，得出利润为90美元。这些计算是正确的。  答案：90
+gsm8k-919,3,1,90,90,408,第1位和第2位都正确地计算了总卖出数量、总收入、总成本和利润。总卖出数量为300根，总收入为240美元，总成本为150美元，利润为90美元。  答案：90
+gsm8k-1206,1,1,40000,40000,280,"= $100,000.    He uses 60% of the loan to pay off his debts:   $100,000 × 0.60 = $60,000.    The leftover amount is:   $100,000 - $60,000 = $40,000.    答案：40000"
+gsm8k-1206,2,1,40000,40000,409,"：   我确认第1位的计算是正确的。   - 房屋价值：$250,000   - 贷款金额：$250,000 × 0.40 = $100,000   - 用于还债的金额：$100,000 × 0.60 = $60,000   - 剩余金额：$100,000 - $60,000 = $40,000    答案：40000"
+gsm8k-1206,3,1,40000,40000,562,"两位的计算过程，确认所有步骤均正确。   - 房屋价值：$250,000   - 贷款金额：$250,000 × 0.40 = $100,000   - 用于还债的金额：$100,000 × 0.60 = $60,000   - 剩余金额：$100,000 - $60,000 = $40,000    答案：40000"
+gsm8k-569,1,1,21,21,207,"Mitchell sold 21 lemonades at $4 each, so his total earnings are 21 * 4 = $84. Liam made $63. The difference in their earnings is 84 - 63 = $21.   答案：21"
+gsm8k-569,2,1,21,21,260,"Mitchell sold 21 lemonades at $4 each, so his total earnings are 21 * 4 = $84. Liam made $63. The difference in their earnings is 84 - 63 = $21.    答案：21"
+gsm8k-569,3,1,21,21,334,"Mitchell sold 21 lemonades at $4 each, so his total earnings are 21 * 4 = $84. Liam made $63. The difference in their earnings is 84 - 63 = $21.    答案：21"
+gsm8k-13,1,1,18,18,416,。  根据题意，她最后剩下 5 个吸尘器，因此：  $$ \frac{1}{2} \left( \frac{2}{3}x - 2 \right) = 5 $$  解这个方程：  $$ \frac{2}{3}x - 2 = 10 $$ $$ \frac{2}{3}x = 12 $$ $$ x = 18 $$  答案：18
+gsm8k-13,2,1,18,18,699,。  根据题意，她最后剩下 5 个吸尘器，因此：  $$ \frac{1}{2} \left( \frac{2}{3}x - 2 \right) = 5 $$  解这个方程：  $$ \frac{2}{3}x - 2 = 10 $$ $$ \frac{2}{3}x = 12 $$ $$ x = 18 $$  答案：18
+gsm8k-13,3,1,18,18,901, 18 - 6 = 12 $ 个。 3. 在红色房子卖出 2 个，剩下 $ 12 - 2 = 10 $ 个。 4. 在橙色房子卖出剩下的一半，即 $ \frac{1}{2} \times 10 = 5 $ 个，剩下 $ 10 - 5 = 5 $ 个。  与题目一致，Melanie 最终剩下 5 个吸尘器。  答案：18
+gsm8k-326,1,1,14,14,298,8 = x + 6 $  We are told that there were a total of 20 people heading to the third stop. So:  $$ x + 6 = 20 $$  Solving for $ x $:  $$ x = 20 - 6 = 14 $$  答案：14
+gsm8k-326,2,1,14,14,408,地设定了变量并逐步推导出表达式。根据其推导：  - 初始人数为 $ x $ - 第一站上车后人数为 $ x + 5 $ - 第二站下车7人，上车8人，最终人数为 $ x + 5 - 7 + 8 = x + 6 $ - 第三站前总人数为20人，因此 $ x + 6 = 20 $  解得 $ x = 14 $  答案：14
+gsm8k-326,3,1,14,14,475,根据前两位智能体的分析，我们已经得出方程：  $$ x + 6 = 20 $$  解得：  $$ x = 20 - 6 = 14 $$  答案：14
+gsm8k-865,1,1,23,23,266,红车有12辆。   绿车比红车少2辆，所以绿车有12 - 2 = 10辆。   蓝车是绿车的3倍，所以蓝车有10 × 3 = 30辆。   红车 + 绿车 + 蓝车 = 12 + 10 + 30 = 52辆。   总共有75辆，所以黄车有75 - 52 = 23辆。    答案：23
+gsm8k-865,2,1,23,23,376,红车有12辆。   绿车比红车少2辆，所以绿车有12 - 2 = 10辆。   蓝车是绿车的3倍，所以蓝车有10 × 3 = 30辆。   红车 + 绿车 + 蓝车 = 12 + 10 + 30 = 52辆。   总共有75辆，所以黄车有75 - 52 = 23辆。    答案：23
+gsm8k-865,3,1,23,23,507,红车有12辆。   绿车比红车少2辆，所以绿车有12 - 2 = 10辆。   蓝车是绿车的3倍，所以蓝车有10 × 3 = 30辆。   红车 + 绿车 + 蓝车 = 12 + 10 + 30 = 52辆。   总共有75辆，所以黄车有75 - 52 = 23辆。    答案：23
+gsm8k-696,1,1,145,145,374,llected by the class = 50 (Adam) + 65 (Betty) + 35 (Tom) + 105 (Marta) = 255 points.    The class is missing 400 - 255 = 145 points to go on the trip.    答案：145
+gsm8k-696,2,1,145,145,438,第1位已经计算出各人的点数和总点数为255，因此类别的总点数为255。    要达到400点的最低门槛，班级还缺少的点数为：   400 - 255 = 145    答案：145
+gsm8k-696,3,1,145,145,523,第1位已经计算出各人的点数和总点数为255，因此类别的总点数为255。    要达到400点的最低门槛，班级还缺少的点数为：   400 - 255 = 145    答案：145
+gsm8k-318,1,1,123,123,250,"gendered children as boys, so the number of nongendered children is $ \frac{1}{10} \times 30 = 3 $.   Total number of children is $30 + 90 + 3 = 123$.    答案：123"
+gsm8k-318,2,1,123,123,307,第1位计算了男生人数为30，女生人数为3倍于男生，即90，非性别儿童人数为男生的1/10，即3。总人数为30 + 90 + 3 = 123。    答案：123
+gsm8k-318,3,1,123,123,411,第1位和第2位都正确地计算了男生、女生和非性别儿童的数量。   - 男生：30   - 女生：3 × 30 = 90   - 非性别儿童：30 ÷ 10 = 3    总人数为：30 + 90 + 3 = 123    答案：123
+gsm8k-440,1,1,98,98,409,} = 2 \times (\text{Length} + \text{Width}) $      Substituting the values:      $ \text{Perimeter} = 2 \times (9 + 40) = 2 \times 49 = 98 \text{ feet} $  答案：98
+gsm8k-440,2,1,98,98,492,第2位智能体：   我确认第1位的计算是正确的。   - 长度从3码转换为9英尺是正确的。   - 面积公式计算宽度为40英尺也是正确的。   - 周长公式 $ 2 \times (9 + 40) = 98 $ 英尺的计算无误。    答案：98
+gsm8k-440,3,1,98,98,596,第3位：   我确认前两位的计算过程和结果均正确。   - 长度从3码转换为9英尺是正确的。   - 面积公式计算宽度为40英尺是正确的。   - 周长公式 $ 2 \times (9 + 40) = 98 $ 英尺的计算无误。    答案：98
+gsm8k-689,1,0,12.00,7,282,费用是$3.20，因此每个糖果的费用是$3.20 ÷ 4 = $0.80。   然后，计算10个lollipop的费用：10 × $0.40 = $4.00。   再计算10个糖果的费用：10 × $0.80 = $8.00。   最后，将两者相加：$4.00 + $8.00 = $12.00。    答案：12.00
+gsm8k-689,2,0,12.00,7,372,第2位智能体：   第1位的计算是正确的。5个lollipop的费用是$2.00，每个糖果$0.80。   10个lollipop的费用是$4.00，10个糖果的费用是$8.00。   总费用为$4.00 + $8.00 = $12.00。    答案：12.00
+gsm8k-689,3,0,12.00,7,486,第3位：   第1位和第2位的计算均正确。   5个lollipop的费用是$2.00，每个糖果$0.80。   10个lollipop的费用是$4.00，10个糖果的费用是$8.00。   总费用为$4.00 + $8.00 = $12.00。    答案：12.00
+gsm8k-189,1,1,34,34,316,的 rides，每个 ride 花费 $33，所以两个 rides 的总费用是 $33 × 2 = $66。  现在，我们把所有费用加起来：$20.25（门票） + $15.75（食物） + $66（rides） = $102。  最后，他们三人平分这笔费用，所以每个人支付 $102 ÷ 3 = $34。  答案：34
+gsm8k-189,2,1,34,34,437,出每人支付 $34。现在我们检查计算是否正确。  门票费用：$20.25   食物费用：$20.25 - $4.50 = $15.75    rides 费用：$33 × 2 = $66    总费用：$20.25 + $15.75 + $66 = $102   每人支付：$102 ÷ 3 = $34    答案：34
+gsm8k-189,3,1,34,34,573,体已经正确地计算了总费用和每人应支付的金额。   门票费用：$20.25   食物费用：$20.25 - $4.50 = $15.75    rides 费用：$33 × 2 = $66    总费用：$20.25 + $15.75 + $66 = $102   每人支付：$102 ÷ 3 = $34    答案：34
+gsm8k-778,1,1,38,38,290,算总花费，首先计算每种水果的费用，然后相加。  - 芒果：6 磅 × $2.00/磅 = $12.00   - 桃子：8 磅 × $1.00/磅 = $8.00   - 杏：6 磅 × $3.00/磅 = $18.00    总花费 = $12.00 + $8.00 + $18.00 = $38.00    答案：38
+gsm8k-778,2,1,38,38,321,第1位智能体已经正确地计算了每种水果的费用并求和，得出的总花费为 $38.00。    答案：38
+gsm8k-778,3,1,38,38,483,芒果（peaches）：6 磅 × $2.00/磅 = $12.00   - 桃子（plums）：8 磅 × $1.00/磅 = $8.00   - 杏（apricots）：6 磅 × $3.00/磅 = $18.00    总花费 = $12.00 + $8.00 + $18.00 = $38.00    答案：38
+gsm8k-198,1,1,320,320,369,d first and second months: $ 60 + 40 = 100 $ cards.   Third month: $ 2 \times 100 = 200 $ cards.   Total after third month: $ 120 + 200 = 320 $ cards.    答案：320
+gsm8k-198,2,1,320,320,575,d first and second months: $ 60 + 40 = 100 $ cards.   Third month: $ 2 \times 100 = 200 $ cards.   Total after third month: $ 120 + 200 = 320 $ cards.    答案：320
+gsm8k-198,3,1,320,320,596,答案：320
+gsm8k-735,1,1,50,50,233,候选人A获得了20%的选票，即100名选民中的20票。   候选人B获得的票数比候选人A多50%，即20 × 1.5 = 30票。   候选人C获得的票数为总票数减去A和B的票数：100 - 20 - 30 = 50票。    答案：50
+gsm8k-735,2,1,50,50,280,第1位计算了候选人A获得20票，候选人B获得30票，候选人C获得的票数为100 - 20 - 30 = 50票。该计算是正确的。  答案：50
+gsm8k-735,3,1,50,50,367,第1位和第2位已经正确计算了候选人A和B的票数，分别是20票和30票。候选人C的票数为总票数100减去A和B的票数，即100 - 20 - 30 = 50票。  答案：50
+gsm8k-704,1,1,50,50,213,"are 3 + 2 = 5 parts. Gerald's share is 3/5 of $100, which is (3/5) * 100 = $60. If Gerald spent $10 on a book, the amount he has left is $60 - $10 = $50.  答案：50"
+gsm8k-704,2,1,50,50,304,"are 3 + 2 = 5 parts. Gerald's share is 3/5 of $100, which is (3/5) * 100 = $60. If Gerald spent $10 on a book, the amount he has left is $60 - $10 = $50.  答案：50"
+gsm8k-704,3,1,50,50,416,"are 3 + 2 = 5 parts. Gerald's share is 3/5 of $100, which is (3/5) * 100 = $60. If Gerald spent $10 on a book, the amount he has left is $60 - $10 = $50.  答案：50"
+gsm8k-1236,1,1,84,84,280," requiring 12 grapes.   So, the mother used $ 4 \times 12 = 48 $ grapes.    Therefore, the total number of grapes at the beginning is $ 36 + 48 = 84 $.    答案：84"
+gsm8k-1236,2,1,84,84,360,第1位计算了Madeline和她哥哥一共用了 $ 6 + 30 = 36 $ 颗葡萄，然后计算了母亲做4个派需要的葡萄数量为 $ 4 \times 12 = 48 $ 颗。因此，总共有 $ 36 + 48 = 84 $ 颗葡萄。  答案：84
+gsm8k-1236,3,1,84,84,508," requiring 12 grapes.   So, the mother used $ 4 \times 12 = 48 $ grapes.    Therefore, the total number of grapes at the beginning is $ 36 + 48 = 84 $.    答案：84"
+gsm8k-541,1,1,50,50,381,"o: $$ 45x = 1125 $$  Solving for $ x $: $$ x = \frac{1125}{45} = 25 $$  So, Elvis saves $25 per day in the first half and $50 per day in the second half.  答案：50"
+gsm8k-541,2,1,50,50,464, x = 25 $. This means Elvis saves $25 per day in the first half and $50 per day in the second half. The calculation is accurate and the logic is sound.    答案：50
+gsm8k-541,3,1,50,50,575,"et up the equation $ 15x + 30x = 1125 $, and solved for $ x = 25 $. Therefore, Elvis needs to save $ 2x = 50 $ per day in the second half of the month.    答案：50"
+gsm8k-88,1,1,8000,8000,236,"ald 的唱片销量为 $ x $，则 Marilyn 的唱片销量为 $ 10x $。根据题意，他们一共卖出了 88,000 张唱片，因此有：  $$ x + 10x = 88,000 $$  $$ 11x = 88,000 $$  $$ x = \frac{88,000}{11} = 8,000 $$  答案：8000"
+gsm8k-88,2,1,8000,8000,279,"第1位智能体正确地设定了变量并列出了方程，得出 Harald 的唱片销量为 8,000 张。该解法逻辑清晰，计算无误。  答案：8000"
+gsm8k-88,3,1,8000,8000,343,"第1位智能体正确地设定了变量并列出了方程，得出 Harald 的唱片销量为 8,000 张。该解法逻辑清晰，计算无误。  答案：8000"
+gsm8k-940,1,1,280,280,204,"efore, the number of children per school is $8 \times 7 = 56$. Since there are 5 different schools, the total number of children is $56 \times 5 = 280$.  答案：280"
+gsm8k-940,2,1,280,280,257,第1位计算了每所学校的学生人数为 $8 \times 7 = 56$，然后乘以 5 所学校得到总人数为 $56 \times 5 = 280$。这个计算是正确的。  答案：280
+gsm8k-940,3,1,280,280,339,第1位和第2位都正确地计算了每所学校的学生人数为 $8 \times 7 = 56$，然后乘以 5 所学校得到总人数为 $56 \times 5 = 280$。因此，最终答案是：  答案：280
+gsm8k-1098,1,1,30,30,196,"ld.   Martha is 4 years younger than Mike, so Martha is 24 - 4 = 20 years old.   Jeff is 10 years older than Martha, so Jeff is 20 + 10 = 30 years old.    答案：30"
+gsm8k-1098,2,1,30,30,259,"ld.   Martha is 4 years younger than Mike, so Martha is 24 - 4 = 20 years old.   Jeff is 10 years older than Martha, so Jeff is 20 + 10 = 30 years old.    答案：30"
+gsm8k-1098,3,1,30,30,343,"ld.   Martha is 4 years younger than Mike, so Martha is 24 - 4 = 20 years old.   Jeff is 10 years older than Martha, so Jeff is 20 + 10 = 30 years old.    答案：30"
+gsm8k-255,1,0,176,192,269,有 $10 \times 20 = 200$ 头牛。  Mr. Sylas 买了 40 头牛，并将它们平均分配到 20 个棚中，每个棚得到 $40 \div 20 = 2$ 头牛。  因此，每个棚现在有 $20 + 2 = 22$ 头牛。  8 个棚的牛的总数是 $8 \times 22 = 176$。  答案：176
+gsm8k-255,2,0,176,192,404,有 20 头牛，总共有 $10 \times 20 = 200$ 头牛。Mr. Sylas 买了 40 头牛并平均分配到 20 个棚中，每个棚得到 $40 \div 20 = 2$ 头牛。因此，每个棚现在有 $20 + 2 = 22$ 头牛。8 个棚的牛的总数是 $8 \times 22 = 176$。  答案：176
+gsm8k-255,3,0,176,192,564,有 20 头牛，总共有 $10 \times 20 = 200$ 头牛。Mr. Sylas 买了 40 头牛并平均分配到 20 个棚中，每个棚得到 $40 \div 20 = 2$ 头牛。因此，每个棚现在有 $20 + 2 = 22$ 头牛。8 个棚的牛的总数是 $8 \times 22 = 176$。  答案：176
+gsm8k-775,1,1,276,276,314,$ 个轮子。   - 每辆摩托车需要 2 个轮子，共 73 辆摩托车，所以需要 $ 73 \times 2 = 146 $ 个轮子。    总轮子需求为 $ 228 + 146 = 374 $ 个轮子。    Henry 有 650 个轮子，因此剩余轮子数为 $ 650 - 374 = 276 $。    答案：276
+gsm8k-775,2,1,276,276,431,第2位：我确认第1位的计算是正确的。   - 汽车所需轮子数：$ 57 \times 4 = 228 $   - 摩托车所需轮子数：$ 73 \times 2 = 146 $   - 总需求轮子数：$ 228 + 146 = 374 $   - 剩余轮子数：$ 650 - 374 = 276 $    答案：276
+gsm8k-775,3,1,276,276,571,3位：我再次验证前两位的计算，确认无误。   - 汽车所需轮子数：$ 57 \times 4 = 228 $   - 摩托车所需轮子数：$ 73 \times 2 = 146 $   - 总需求轮子数：$ 228 + 146 = 374 $   - 剩余轮子数：$ 650 - 374 = 276 $    答案：276
+gsm8k-161,1,1,32,32,317,fish.    Total fish caught by Anakin: $10 + 6 + 3 = 19$.   Total fish caught by Locsin: $5 + 3 + 5 = 13$.    Total fish caught by both: $19 + 13 = 32$.    答案：32
+gsm8k-161,2,1,32,32,403,第1位已经计算了Anakin和Locsin各自捕获的鱼的数量，并得出总鱼数为32。   经过检查，计算过程正确：   - Anakin: 10 + 6 + 3 = 19   - Locsin: 5 + 3 + 5 = 13   - 总计: 19 + 13 = 32    答案：32
+gsm8k-161,3,1,32,32,507,第1位和第2位已经正确计算了Anakin和Locsin各自捕获的鱼的数量，并得出总鱼数为32。   - Anakin: 10 + 6 + 3 = 19   - Locsin: 5 + 3 + 5 = 13   - 总计: 19 + 13 = 32    答案：32
+gsm8k-1130,1,1,25,25,388,= 200 \text{ 盎司} $$  蜡笔和盒子的总重量是： $$ 200 \text{（蜡笔）} + 200 \text{（盒子）} = 400 \text{ 盎司} $$  因为 1 磅 = 16 盎司，所以总重量换算成磅是： $$ \frac{400}{16} = 25 \text{ 磅} $$  答案：25
+gsm8k-1130,2,1,25,25,429,第1位智能体已经计算出蜡笔和盒子的总重量为 400 盎司，并换算成磅为 25 磅。该计算过程是正确的。  答案：25
+gsm8k-1130,3,1,25,25,449,答案：25
+gsm8k-600,1,1,10,10,242,"t is 8 + 4 = 12 pounds. However, this weight is too heavy, so he uses a weight two pounds lighter than 12 pounds. Subtracting 2 from 12 gives 10 pounds.   答案：10"
+gsm8k-600,2,1,10,10,335,"t is 8 + 4 = 12 pounds. However, this weight is too heavy, so he uses a weight two pounds lighter than 12 pounds. Subtracting 2 from 12 gives 10 pounds.   答案：10"
+gsm8k-600,3,1,10,10,449,"t is 8 + 4 = 12 pounds. However, this weight is too heavy, so he uses a weight two pounds lighter than 12 pounds. Subtracting 2 from 12 gives 10 pounds.   答案：10"
+gsm8k-1287,1,1,84,84,339,。  另一个兄弟的年龄没有给出，但题目中只提到两个兄弟，所以另一个兄弟的年龄可以是任意值，但题目没有提供更多信息，因此我们假设另一个兄弟的年龄是 12 岁（与已知的兄弟年龄相同）。  因此，两个兄弟的总年龄是 $12 + 24 = 36$ 岁。  所有兄弟姐妹的总年龄是 $48 + 36 = 84$ 岁。  答案：84
+gsm8k-1287,2,1,84,84,526,另一个兄弟的年龄并未给出，因此不能假设其年龄为12岁。由于题目没有提供更多信息，我们只能计算已知的年龄。  因此，总年龄为：   3个姐妹的总年龄 = $3 \times 16 = 48$   两个兄弟的总年龄 = $12 + 24 = 36$    所有兄弟姐妹的总年龄 = $48 + 36 = 84$  答案：84
+gsm8k-1287,3,1,84,84,733,然第1位智能体假设另一个兄弟的年龄为12岁，但这是不必要的假设，因为题目中只提到两个兄弟，且只给出一个兄弟的年龄和年长兄弟的年龄关系。因此，另一个兄弟的年龄并未被指定，但题目并未要求我们计算所有可能的年龄组合，而是要求我们计算所有已知兄弟姐妹的总年龄。  因此，总年龄为：   $48 + 36 = 84$  答案：84
+gsm8k-1266,1,1,147,147,257,"total daily consumption:   $15 + 6 = 21$ kilograms per day.    Finally, multiply by 7 to find the weekly consumption:   $21 \times 7 = 147$ kilograms.    答案：147"
+gsm8k-1266,2,1,147,147,371,确认第1位的计算是正确的。   - 3只德国牧羊犬每天消耗 $3 \times 5 = 15$ 千克。   - 2只斗牛犬每天消耗 $2 \times 3 = 6$ 千克。   - 总共每天消耗 $15 + 6 = 21$ 千克。   - 一周的消耗为 $21 \times 7 = 147$ 千克。    答案：147
+gsm8k-1266,3,1,147,147,500,：   我确认前两位的计算过程和结果都是正确的。   - 每天德国牧羊犬消耗 $3 \times 5 = 15$ 千克，斗牛犬消耗 $2 \times 3 = 6$ 千克。   - 总共每天消耗 $15 + 6 = 21$ 千克。   - 一周的消耗为 $21 \times 7 = 147$ 千克。    答案：147
+gsm8k-740,1,1,25,25,245,总共有50名学生。   喜欢烘焙的有10人，喜欢打篮球的有5人。   剩下的学生喜欢玩视频游戏或弹音乐。   喜欢弹音乐的人数是喜欢打篮球人数的两倍，即 $5 \times 2 = 10$ 人。    因此，喜欢玩视频游戏的人数为：   $50 - 10 - 5 - 10 = 25$    答案：25
+gsm8k-740,2,1,25,25,319,总共有50名学生。   喜欢烘焙的有10人，喜欢打篮球的有5人，喜欢弹音乐的有 $5 \times 2 = 10$ 人。    因此，喜欢玩视频游戏的人数为：   $50 - 10 - 5 - 10 = 25$    答案：25
+gsm8k-740,3,1,25,25,414,总共有50名学生。   喜欢烘焙的有10人，喜欢打篮球的有5人，喜欢弹音乐的有 $5 \times 2 = 10$ 人。    因此，喜欢玩视频游戏的人数为：   $50 - 10 - 5 - 10 = 25$    答案：25
+gsm8k-1182,1,1,1800,1800,289,"oks, which is: $$ 54 \times 100 = 5400 \text{ books} $$  Now, we divide the total number of books by the number of schools: $$ \frac{5400}{3} = 1800 $$  答案：1800"
+gsm8k-1182,2,1,1800,1800,449,"oks, which is: $$ 54 \times 100 = 5400 \text{ books} $$  Now, we divide the total number of books by the number of schools: $$ \frac{5400}{3} = 1800 $$  答案：1800"
+gsm8k-1182,3,1,1800,1800,630,"oks, which is: $$ 54 \times 100 = 5400 \text{ books} $$  Now, we divide the total number of books by the number of schools: $$ \frac{5400}{3} = 1800 $$  答案：1800"
+gsm8k-393,1,1,20,20,257, $ 4 + 2 + 1.5 = 7.5 $ hours.   Time spent editing = 1.5 hours.    Percentage of total work time spent editing = $ \frac{1.5}{7.5} \times 100 = 20\% $.    答案：20
+gsm8k-393,2,1,20,20,392,下：  - 写作时间：4小时   - 录音时间：4 ÷ 2 = 2小时   - 编辑时间：90分钟 = 1.5小时    总工作时间 = 4 + 2 + 1.5 = 7.5小时   编辑时间占比 = (1.5 ÷ 7.5) × 100 = 20%    第2位智能体无需修改，因为计算过程和结果都正确。    答案：20
+gsm8k-393,3,1,20,20,412,答案：20
+gsm8k-142,1,1,140,140,215,"n one week (7 days), he would work 2 hours/day × 7 days = 14 hours. Since he earns $10 per hour, his total earnings would be 14 hours × $10/hour = $140.  答案：140"
+gsm8k-142,2,1,140,140,297,"n one week (7 days), he would work 2 hours/day × 7 days = 14 hours. Since he earns $10 per hour, his total earnings would be 14 hours × $10/hour = $140.  答案：140"
+gsm8k-142,3,1,140,140,400,"n one week (7 days), he would work 2 hours/day × 7 days = 14 hours. Since he earns $10 per hour, his total earnings would be 14 hours × $10/hour = $140.  答案：140"
+gsm8k-93,1,1,36,36,265,"was 38 + 2 = 40 seconds.    Gerald improved his speed by 10%, which means his new time is 90% of his original time.   New time = 40 × 0.9 = 36 seconds.    答案：36"
+gsm8k-93,2,1,36,36,316,第1位智能体已经计算出Gerald原来的跑步时间为40秒，并且根据10%的速度提升，得出新的时间为36秒。该计算是正确的，因为速度提升10%意味着时间减少到原来的90%。  答案：36
+gsm8k-93,3,1,36,36,429,"was 38 + 2 = 40 seconds.    Gerald improved his speed by 10%, which means his new time is 90% of his original time.   New time = 40 × 0.9 = 36 seconds.    答案：36"
+gsm8k-466,1,1,1,1,266,"cost before discount is 20 * 0.50 = $10. She received a 10% discount, so she paid 10 * 0.90 = $9.  The difference in the amount they paid is $9 - $8 = $1.  答案：1"
+gsm8k-466,2,1,1,1,335,第1位计算了Becky和Kelly各自购买苹果的总费用，并计算了折扣后的金额。Becky的总费用是$9，减去$1折扣后为$8；Kelly的总费用是$10，减去10%折扣后为$9。两者的差额是$1。  答案：1
+gsm8k-466,3,1,1,1,484,"cost before discount is 20 * 0.50 = $10. She received a 10% discount, so she paid 10 * 0.90 = $9.  The difference in the amount they paid is $9 - $8 = $1.  答案：1"
+gsm8k-592,1,1,1,1,267,两倍，即 $4 × 2 = $8。   因此，eBay 的总费用是 $13 + $8 = $21。    接下来，计算 Amazon 的总费用：   $16（鞋子） + $4（shipping） = $20。    最后，计算 eBay 比 Amazon 更贵的金额：   $21 - $20 = $1。    答案：1
+gsm8k-592,2,1,1,1,330,第2位：   我确认第1位的计算是正确的。eBay 的总费用是 $13 + $8 = $21，而 Amazon 的总费用是 $16 + $4 = $20。两者之差为 $21 - $20 = $1。    答案：1
+gsm8k-592,3,1,1,1,435,第3位：   我再次验证前两位的计算。eBay 的鞋子价格是 $13，shipping 是 Amazon 的两倍，即 $4 × 2 = $8，总费用为 $13 + $8 = $21。Amazon 的总费用是 $16 + $4 = $20。两者之差为 $21 - $20 = $1。    答案：1
+gsm8k-163,1,0,$6,50,328,：5 个 × $4 = $20。 - 动作玩偶：3 个 × $x = $3x。 - 玩偶：1 个 × ($3x + 4) = $3x + 4。  总价值 = $20 + $3x + $3x + $4 = $24 + $6x。  由于题目中没有给出动作玩偶的具体价格，因此无法得出一个确定的数值答案。   答案：无法确定。
+gsm8k-163,2,0,54,50,474,动作玩偶成本是 $5”，因此我们可以代入 $x = 5。  现在重新计算所有玩具的总价值：  - 红车：5 个 × $4 = $20   - 动作玩偶：3 个 × $5 = $15   - 玩偶：1 个 × ($3×5 + 4) = $19    总价值 = $20 + $15 + $19 = $54    答案：54
+gsm8k-163,3,0,54,50,622, $4，共5个，总价值为 $5 × 4 = $20   - 动作玩偶每个成本 $5，共3个，总价值为 $3 × 5 = $15   - 玩偶成本 = 3 × 动作玩偶成本 + 红车成本 = 3 × 5 + 4 = $19    因此，所有玩具的总价值为：   $20 + $15 + $19 = $54    答案：54
+gsm8k-206,1,1,860,860,342,周 × 25 公里/次 × 4 周 = 500 公里。  在第二阶段，Micheal 每周骑车 2 次，每次 60 公里，持续 3 周。   所以第二阶段的总距离是：   2 次/周 × 60 公里/次 × 3 周 = 360 公里。  总距离是：   500 公里 + 360 公里 = 860 公里。  答案：860
+gsm8k-206,2,1,860,860,382,第1位计算了第一阶段和第二阶段的总距离，分别为500公里和360公里。   第2位确认了这些计算是正确的，没有发现错误。  答案：860
+gsm8k-206,3,1,860,860,403,答案：860

@@ -1,0 +1,4 @@
+# 本地冒烟只需要这些（torch 本机已有 CPU 版；Pod 上用 .venv-vllm 里的 torch）
+numpy>=1.26
+requests>=2.31
+matplotlib>=3.7
