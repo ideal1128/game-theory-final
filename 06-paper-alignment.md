@@ -2,6 +2,8 @@
 
 > 原文：《Everyone Contributes! Incentivizing Strategic Cooperation in Multi-LLM Systems via Sequential Public Goods Games》，arXiv:2508.02076v1（2025-08-04），AAMAS 2026，DOI 10.65109/sjpo2377。
 > 全文（HTML 转文本）已存 `refs/paper.txt`，原页 `refs/paper.html`。
+>
+> **2026-12-24 补记**：官方代码仓库已在 GitHub 公开——`https://github.com/YunhaoLiang/MAC-SPGG`（第一作者账号，MIT，2026-01-07 创建、2026-01-27 最后推送），含 3.0 MB 推理 checkpoint（Llama3.1-8B / SmolLM2-1.7B / Qwen3-8B 三个策略网络）、GSM8K 的 API 与本地两套评测脚本、评估器训练脚本与附录 PDF。arXiv v1（2025-08）正文与页面**当时没有**该链接；我们 2026-08 与 2026-12 的检索只覆盖 arXiv 页面与全文，未做 GitHub 仓库检索，因此**未使用其代码**，本文件的全部对齐结论仍以 arXiv v1 为准。
 
 ## 1. 04 里 8 条待核项，逐条关闭
 

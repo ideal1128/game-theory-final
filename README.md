@@ -39,6 +39,7 @@ python tools/plot_forest.py
 
 - **代码**：MIT（见 `LICENSE`）；**文档、图表、实验数据**：CC BY 4.0。
 - 原论文（Liang 等, AAMAS 2026, arXiv:2508.02076v1）版权归原作者，本仓库**不重发原文全文**（见 `refs/README.md`）。
+- 官方代码仓库（2026-01 公开，MIT）：<https://github.com/YunhaoLiang/MAC-SPGG>；本仓库的复现**未使用**其代码（理由见 `06-paper-alignment.md` 顶部补记）。
 - 引用本仓库请用 `CITATION.cff`。
 - 仓库**不含任何 API key、账号凭据或个人信息**；云端实验共花费约 2.6 USD，pod 均已销毁。
 - 免责：课程作业，样本与配置有限（200 题、单卡、单种子），结论只在其配置范围内成立；负结果不应被读作“机制普遍无效”。
